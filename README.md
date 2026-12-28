@@ -23,7 +23,8 @@ Measured on 2026-12-28, with the web fetch tools of Claude and Codex, on links t
   sent as `application/octet-stream`, as `raw.githubusercontent.com` does ([test](#the-content-type-matters)).
 - Google Docs: give `https://docs.google.com/document/d/<ID>/export?format=txt`, not the `/edit` link.
 - PDF in a GitHub repository: `https://cdn.jsdelivr.net/gh/<user>/<repo>@<branch>/<file>` works for Claude, the GitHub links do not.
-- Codex: attach the file; no new link worked.
+- Codex: attach the file, or let it download the link with `curl` in a sandbox that has network access; its web tool opened
+  no new link.
 
 ## Results
 
@@ -121,6 +122,26 @@ string that makes the URL new:
 It also reads `github.com/torvalds/linux/blob/master/README` (one run), so GitHub as such is not refused. For the published
 links, novelty and platform cannot be told apart: we do not know which URLs Codex has seen. After a refusal Codex often tries
 `curl` in its sandbox, which has no network; its `ERROR` rows ("could not resolve host") are such attempts.
+
+#### What is known about the cause (read on 2026-12-28)
+
+- **The mechanism exists at OpenAI.** Its [link safety post](https://openai.com/index/ai-agent-link-safety) (January 2026) and
+  [paper](https://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf) describe a "dynamic
+  allow-list": an agent loads a URL automatically only if it matches exactly, after canonicalization, one that OpenAI's
+  search crawler has visited. The purpose is to stop a prompt injection from leaking data in a URL. A trusted domain does not
+  help, and neither text is about Codex by name.
+- **Others see the same in Codex.** In [openai/codex#49516](https://github.com/openai/codex/issues/49516) and
+  [#60108](https://github.com/openai/codex/issues/60108), users report, with live search on, that a known page opens while the
+  same page with a new query string does not. Site owners found no request in their logs: the refusal seems to come before
+  the fetch. Both issues are open, and no one from OpenAI has explained the cause there.
+- **It is not our setting.** We ran `--search`, which is the `live` mode. Codex documents another mode, `indexed`, in which
+  the index gates page fetches ([PR 28489](https://github.com/openai/codex/pull/28489)); `live` behaves here as we would
+  expect of `indexed`.
+- **It is stricter than the paper.** The paper says that URLs given by the user were marked safe. Our prompts give the URL, and
+  Codex refuses it. ChatGPT differs: in #49516, site owners log its fetches of URLs with new query strings.
+
+So an index check explains all of this, but it is an inference: OpenAI has not confirmed that Codex's live mode applies it.
+Some refusals in those reports may have other causes, such as redirects between hosts.
 
 ### The content type matters
 
