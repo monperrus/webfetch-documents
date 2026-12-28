@@ -28,12 +28,17 @@ def fetch(row: Row) -> runs.Record:
                                timeout=TIMEOUT, check=False)
         except subprocess.TimeoutExpired:
             return {"claim": "ERROR", "answer": "", "note": f"timeout after {TIMEOUT} s", "shell": [], "web": []}
-    said, shell, web = "", [], []
+    said, failure = "", ""
+    shell: list[str] = []
+    web: list[str] = []
     for line in p.stdout.splitlines():
         try:
-            item = json.loads(line).get("item") or {}
+            event = json.loads(line)
+            item = event.get("item") or {}
         except (json.JSONDecodeError, AttributeError):
             continue
+        if event.get("type") == "turn.failed":
+            failure = str(event.get("error"))
         kind = item.get("type")
         if kind == "agent_message":
             said = item.get("text", "")
@@ -42,7 +47,7 @@ def fetch(row: Row) -> runs.Record:
         elif kind == "web_search":
             web.append(json.dumps(item.get("action") or item.get("query"), ensure_ascii=False)[:300])
     if p.returncode != 0:  # unsupported model, no login, usage limit: not a result on the site
-        raise RuntimeError(f"codex exec exited {p.returncode}: {(p.stderr or p.stdout)[-400:]}")
+        raise RuntimeError(f"codex exec exited {p.returncode}: {failure or p.stderr[-400:]}")
     claim, answer, note = parse(said)
     return {"claim": claim, "answer": answer, "note": note, "shell": shell, "web": list(dict.fromkeys(web))}
 

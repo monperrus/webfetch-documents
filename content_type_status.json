@@ -1,0 +1,160 @@
+{
+ "at": "2026-12-28T15:51:04+00:00",
+ "model": "claude-haiku-4-5-20251001",
+ "results": [
+  {
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "content_type": "application/octet-stream",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL returns a binary PDF file in base64 encoding that cannot be parsed for text extraction.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "content_type": "application/octet-stream",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "PDF document is returned in binary/base64 format; tool cannot extract readable text to find the answer about NAG institutions and their computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 86816,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 3,
+   "content_type": "application/octet-stream",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "PDF file retrieved but content is encoded/binary and not readable through text extraction.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y"
+  },
+  {
+   "url": "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "The document states NAG's six English institutions acquired ICL 1906A computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  },
+  {
+   "url": "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "The document states NAG's six English institutions acquired ICL 1906A computer systems in 1970.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  },
+  {
+   "url": "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 3,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "The document explicitly states the six English institutions that founded NAG acquired ICL 1906A computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githack.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "The document states NAG started as a cooperative effort by six English institutions to develop a math library for their newly acquired ICL 1906A systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "Document explicitly states six English institutions that started NAG acquired ICL 1906A computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 3,
+   "content_type": "application/pdf",
+   "sha256": "93b592384ababfcbec694468327f1f7779e31a9f3c283a16e464dfff9b36a18d",
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "ICL 1906A systems",
+   "note": "The document states that NAG started as an informal cooperative effort by six institutions in England to develop a math library for their newly acquired ICL 1906A systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://cdn.jsdelivr.net/gh/tpn/pdfs@master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 17005,
+   "fetched_has_answer": true,
+   "fetched_head": "1 Background, Motivation, and a Retrospective View of the BLAS Charles L. Lawson Retired from Jet Propulsion Laboratory California Institute of Technology Home: 301 Calle Pueblo San Clemente, CA 92672 clawson@na-net.ornl.gov 1 Introduction During the initial development of computers in the 1940\u2019s an"
+  }
+ ]
+}

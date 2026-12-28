@@ -38,6 +38,17 @@ def document_text(source: dict[str, str]) -> str:
 
 
 def fetch(row: Row) -> runs.Record:
+    """Ask, and ask again while the tool answers too_many_requests, so that our own pace is not measured. What
+    remains after a minute is a limit on that site: on 2026-12-28, other sites were fetched between two refusals."""
+    for wait in (20, 40):
+        rec = ask(row)
+        if "too_many_requests" not in rec["tool_errors"] or rec["claim"] != "ERROR":
+            return rec
+        time.sleep(wait)
+    return ask(row)
+
+
+def ask(row: Row) -> runs.Record:
     messages: list[Any] = [{"role": "user", "content": PROMPT.format(url=row["url"], question=row["question"])}]
     errors: list[str] = []
     urls: list[str] = []

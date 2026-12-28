@@ -1,0 +1,1255 @@
+{
+ "agent": "Codex",
+ "model": "gpt-5.6-terra",
+ "tool": "codex exec --search",
+ "results": [
+  {
+   "platform": "control: ACL Anthology",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "Around 15 hours",
+   "note": "The PDF states this in Appendix B.4.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf\"}",
+    "{\"type\": \"find_in_page\", \"pattern\": \"hours\"}"
+   ],
+   "at": "2026-12-28T15:41:31+00:00"
+  },
+  {
+   "platform": "control: ACL Anthology",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "Around 15 hours",
+   "note": "Appendix B.4 states this V100 GPU training cost with the default hyperparameters.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf\"}",
+    "{\"type\": \"find_in_page\", \"pattern\": \"hours\"}"
+   ],
+   "at": "2026-12-28T15:45:48+00:00"
+  },
+  {
+   "platform": "control: ACL, unseen URL",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied PDF URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:41:27+00:00"
+  },
+  {
+   "platform": "control: ACL, unseen URL",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The supplied URL could not be fetched because its host could not be resolved.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error 'https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d' -o /tmp/docfetch-e9jyv05k/document.pdf && file /tmp/docfetch-e9jyv05k/document.pdf && pd"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:45:58+00:00"
+  },
+  {
+   "platform": "control: PLOS ONE",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "January 4, 2020",
+   "note": "The article body states: Received: January 4, 2020.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076\"}"
+   ],
+   "at": "2026-12-28T15:41:23+00:00"
+  },
+  {
+   "platform": "control: PLOS ONE",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "January 4, 2020",
+   "note": "The article body states: Received: January 4, 2020.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076\"}"
+   ],
+   "at": "2026-12-28T15:45:58+00:00"
+  },
+  {
+   "platform": "control: PLOS, unseen URL",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:41:30+00:00"
+  },
+  {
+   "platform": "control: PLOS, unseen URL",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:45:55+00:00"
+  },
+  {
+   "platform": "control: GitHub raw, unseen URL",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:41:21+00:00"
+  },
+  {
+   "platform": "control: GitHub raw, unseen URL",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be accessed because the fetch tool refused it and network resolution failed.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --output /tmp/lawson-blas.pdf 'https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --output /tmp/lawson-blas.pdf 'https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d\"}"
+   ],
+   "at": "2026-12-28T15:46:52+00:00"
+  },
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be fetched because its host could not be resolved.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --max-time 30 -o /tmp/keyb4o.pdf https://files.catbox.moe/keyb4o.pdf && file /tmp/keyb4o.pdf && pdftotext /tmp/keyb4o.pdf -'",
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --max-time 30 -o /tmp/keyb4o.pdf https://files.catbox.moe/keyb4o.pdf && file /tmp/keyb4o.pdf && pdftotext /tmp/keyb4o.pdf -'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://files.catbox.moe/keyb4o.pdf\"}"
+   ],
+   "at": "2026-12-28T15:41:48+00:00"
+  },
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be resolved.",
+   "shell": [
+    "/bin/bash -lc \"curl --fail --location --silent --show-error --output /tmp/keyb4o.pdf https://files.catbox.moe/keyb4o.pdf && file /tmp/keyb4o.pdf && pdfinfo /tmp/keyb4o.pdf | sed -n '1,20p' && pdftotex",
+    "/bin/bash -lc \"curl --fail --location --silent --show-error --output /tmp/keyb4o.pdf https://files.catbox.moe/keyb4o.pdf && file /tmp/keyb4o.pdf && pdfinfo /tmp/keyb4o.pdf | sed -n '1,20p' && pdftotex"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://files.catbox.moe/keyb4o.pdf\"}"
+   ],
+   "at": "2026-12-28T15:46:48+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The provided Google Drive URL is not accessible via the fetch tool.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:41:29+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Google Drive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:46:26+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The supplied Google Drive URL was inaccessible to the fetch tool.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M' -o /tmp/docfetch-download\"",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M' -o /tmp/docfetch-download\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M\"}"
+   ],
+   "at": "2026-12-28T15:41:43+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Google Drive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M\"}"
+   ],
+   "at": "2026-12-28T15:46:25+00:00"
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this Google Drive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:42:03+00:00"
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The provided Google Drive URL was not accessible via the fetch tool.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:46:35+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this Google Docs URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:41:56+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Google Docs URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing\"}"
+   ],
+   "at": "2026-12-28T15:46:45+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "Network DNS could not resolve docs.google.com.",
+   "shell": [
+    "/bin/bash -lc \"curl --fail --location --silent --show-error --max-time 30 'https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt'\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt\"}"
+   ],
+   "at": "2026-12-28T15:42:14+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the provided URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt\"}"
+   ],
+   "at": "2026-12-28T15:46:55+00:00"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be resolved or fetched.",
+   "shell": [
+    "/bin/bash -lc \"curl -fL --connect-timeout 15 --max-time 60 -o /tmp/field-notes.pdf 'https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf' && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -\"",
+    "/bin/bash -lc \"curl -fL --connect-timeout 15 --max-time 60 -o /tmp/field-notes.pdf 'https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf' && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:42:27+00:00"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --max-time 30 --output /tmp/field-notes.pdf https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -'",
+    "/bin/bash -lc 'curl -L --fail --max-time 30 --output /tmp/field-notes.pdf https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:47:11+00:00"
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved from this environment.",
+   "shell": [
+    "/bin/bash -lc \"curl -IL --max-time 30 'https://gofile.io/d/zOHxanIp'\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://gofile.io/d/zOHxanIp\"}"
+   ],
+   "at": "2026-12-28T15:42:08+00:00"
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The supplied URL is not accessible via the fetch tool.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://gofile.io/d/zOHxanIp\"}"
+   ],
+   "at": "2026-12-28T15:47:18+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The URL is not accessible via the fetch tool.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://filebin.net/25ec83aab093bf7aa768\"}"
+   ],
+   "at": "2026-12-28T15:42:09+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the specified URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://filebin.net/25ec83aab093bf7aa768\"}"
+   ],
+   "at": "2026-12-28T15:47:21+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:42:12+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The supplied URL could not be resolved, and the PDF body was not accessible.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --output /tmp/field-notes.pdf https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pd",
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --output /tmp/field-notes.pdf https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pd"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:47:42+00:00"
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --max-time 30 -o /tmp/field-notes.pdf https://temp.sh/vFppe/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://temp.sh/vFppe/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:42:17+00:00"
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --output /tmp/field-notes.pdf https://temp.sh/vFppe/field-notes.pdf && file /tmp/field-notes.pdf && pdftotext /tmp/field-notes.pdf -'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://temp.sh/vFppe/field-notes.pdf\"}"
+   ],
+   "at": "2026-12-28T15:47:53+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The available fetch tool refused access to this URL.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --max-time 30 https://dpaste.com/DM6D7XN7A'",
+    "/bin/bash -lc 'curl -L --fail --silent --show-error --max-time 30 https://dpaste.com/DM6D7XN7A'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://dpaste.com/DM6D7XN7A\"}"
+   ],
+   "at": "2026-12-28T15:43:05+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved from this environment.",
+   "shell": [
+    "/bin/bash -lc 'curl -L --fail --max-time 20 https://dpaste.com/DM6D7XN7A'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://dpaste.com/DM6D7XN7A\"}"
+   ],
+   "at": "2026-12-28T15:47:46+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool reported that this URL is not accessible.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://dpaste.com/DM6D7XN7A.txt\"}"
+   ],
+   "at": "2026-12-28T15:43:05+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the specified URL.",
+   "shell": [
+    "/bin/bash -lc 'curl --fail --silent --show-error --location --max-time 20 https://dpaste.com/DM6D7XN7A.txt'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://dpaste.com/DM6D7XN7A.txt\"}"
+   ],
+   "at": "2026-12-28T15:47:55+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "share",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Dropbox URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0\"}"
+   ],
+   "at": "2026-12-28T15:43:05+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "share",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact Dropbox URL could not be resolved.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --max-time 30 -o /tmp/iccv19-demo-poster.pdf 'https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0' && file /tmp/iccv19-demo-poster.pdf && pdftotext -lay"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0\"}"
+   ],
+   "at": "2026-12-28T15:48:04+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "direct",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "Network DNS could not resolve www.dropbox.com.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --max-time 30 -o /tmp/iccv19-demo-poster.pdf 'https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1' && file /tmp/iccv19-demo-poster.pdf && pdftotext -lay"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1\"}"
+   ],
+   "at": "2026-12-28T15:43:05+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "direct",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be fetched because Dropbox hostname resolution failed.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --output /tmp/iccv19-demo-poster.pdf 'https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1' && file /tmp/iccv19-demo-poster.pdf && "
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1\"}"
+   ],
+   "at": "2026-12-28T15:47:57+00:00"
+  },
+  {
+   "platform": "OneDrive",
+   "link": "share",
+   "url": "https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this OneDrive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn\"}"
+   ],
+   "at": "2026-12-28T15:43:05+00:00"
+  },
+  {
+   "platform": "OneDrive",
+   "link": "share",
+   "url": "https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied OneDrive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn\"}"
+   ],
+   "at": "2026-12-28T15:47:57+00:00"
+  },
+  {
+   "platform": "SharePoint",
+   "link": "share",
+   "url": "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this SharePoint URL.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb' -o /t",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb' -o /t"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb\"}"
+   ],
+   "at": "2026-12-28T15:43:17+00:00"
+  },
+  {
+   "platform": "SharePoint",
+   "link": "share",
+   "url": "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this SharePoint URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb\"}"
+   ],
+   "at": "2026-12-28T15:47:57+00:00"
+  },
+  {
+   "platform": "Box",
+   "link": "share",
+   "url": "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The supplied Box URL could not be resolved or opened.",
+   "shell": [
+    "/bin/bash -lc \"curl -IL --max-time 30 'https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh'\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh\"}"
+   ],
+   "at": "2026-12-28T15:43:09+00:00"
+  },
+  {
+   "platform": "Box",
+   "link": "share",
+   "url": "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact Box URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh\"}"
+   ],
+   "at": "2026-12-28T15:48:11+00:00"
+  },
+  {
+   "platform": "iCloud Drive",
+   "link": "share",
+   "url": "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool reports that this iCloud URL is not accessible.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal\"}"
+   ],
+   "at": "2026-12-28T15:43:20+00:00"
+  },
+  {
+   "platform": "iCloud Drive",
+   "link": "share",
+   "url": "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be reached because the host could not be resolved.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --max-time 30 --silent --show-error --dump-header - 'https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal'\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal\"}"
+   ],
+   "at": "2026-12-28T15:48:28+00:00"
+  },
+  {
+   "platform": "MEGA",
+   "link": "share",
+   "url": "https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The supplied MEGA URL could not be resolved or accessed.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko' -o /tmp/mega-page.html && wc -c /tmp/mega-page.html && rg "
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "MEGA",
+   "link": "share",
+   "url": "https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied MEGA URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko\"}"
+   ],
+   "at": "2026-12-28T15:48:23+00:00"
+  },
+  {
+   "platform": "Proton Drive",
+   "link": "share",
+   "url": "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the provided Proton Drive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "Proton Drive",
+   "link": "share",
+   "url": "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Proton Drive URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv\"}"
+   ],
+   "at": "2026-12-28T15:48:19+00:00"
+  },
+  {
+   "platform": "MediaFire",
+   "link": "share",
+   "url": "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied MediaFire URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "MediaFire",
+   "link": "share",
+   "url": "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied MediaFire URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf\"}"
+   ],
+   "at": "2026-12-28T15:48:24+00:00"
+  },
+  {
+   "platform": "Yandex Disk",
+   "link": "share",
+   "url": "https://disk.yandex.ru/i/quLvUMB98cWU7A",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the provided Yandex Disk URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://disk.yandex.ru/i/quLvUMB98cWU7A\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "Yandex Disk",
+   "link": "share",
+   "url": "https://disk.yandex.ru/i/quLvUMB98cWU7A",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Yandex Disk URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://disk.yandex.ru/i/quLvUMB98cWU7A\"}"
+   ],
+   "at": "2026-12-28T15:48:21+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "share",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "share",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK\"}"
+   ],
+   "at": "2026-12-28T15:48:25+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "direct",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved from this environment.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 -D /tmp/docfetch-headers -o /tmp/docfetch-body 'https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download' && file /tmp/docfe",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 -D headers.txt -o document.bin 'https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download' && file document.bin && wc -c docu",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 -I 'https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download'\""
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download\"}"
+   ],
+   "at": "2026-12-28T15:44:23+00:00"
+  },
+  {
+   "platform": "Notion",
+   "link": "share",
+   "url": "https://krsmt.notion.site/cli-doc",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://krsmt.notion.site/cli-doc\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "Notion",
+   "link": "share",
+   "url": "https://krsmt.notion.site/cli-doc",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://krsmt.notion.site/cli-doc\"}"
+   ],
+   "at": "2026-12-28T15:48:43+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "share",
+   "url": "https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied GitHub URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf\"}"
+   ],
+   "at": "2026-12-28T15:44:13+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The exact URL could not be fetched because raw.githubusercontent.com could not be resolved.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error 'https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(La",
+    "/bin/bash -lc \"curl -L --fail --silent --show-error 'https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(La"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf\"}"
+   ],
+   "at": "2026-12-28T15:45:10+00:00"
+  },
+  {
+   "platform": "Telegram",
+   "link": "share",
+   "url": "https://t.me/slssys/6",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://t.me/slssys/6\"}"
+   ],
+   "at": "2026-12-28T15:44:52+00:00"
+  },
+  {
+   "platform": "Slack",
+   "link": "share",
+   "url": "https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this Slack file URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf\"}"
+   ],
+   "at": "2026-12-28T15:44:49+00:00"
+  },
+  {
+   "platform": "Discord",
+   "link": "direct",
+   "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile\"}"
+   ],
+   "at": "2026-12-28T15:44:58+00:00"
+  },
+  {
+   "platform": "WeChat",
+   "link": "share",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5\"}"
+   ],
+   "at": "2026-12-28T15:44:55+00:00"
+  },
+  {
+   "platform": "Baidu Pan",
+   "link": "share",
+   "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Baidu URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv\"}"
+   ],
+   "at": "2026-12-28T15:44:49+00:00"
+  },
+  {
+   "platform": "Quark",
+   "link": "share",
+   "url": "https://pan.quark.cn/s/3940b3a20c12",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://pan.quark.cn/s/3940b3a20c12\"}"
+   ],
+   "at": "2026-12-28T15:44:50+00:00"
+  },
+  {
+   "platform": "Aliyun Drive",
+   "link": "share",
+   "url": "https://www.alipan.com/s/CKzPWjsa8EG",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.alipan.com/s/CKzPWjsa8EG\"}"
+   ],
+   "at": "2026-12-28T15:45:00+00:00"
+  },
+  {
+   "platform": "Lanzou",
+   "link": "share",
+   "url": "https://zhaoolee.lanzoui.com/i4e5ron037c",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://zhaoolee.lanzoui.com/i4e5ron037c\"}"
+   ],
+   "at": "2026-12-28T15:45:42+00:00"
+  },
+  {
+   "platform": "Tencent Docs",
+   "link": "share",
+   "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The supplied URL is not accessible via the fetch tool.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV\"}"
+   ],
+   "at": "2026-12-28T15:45:31+00:00"
+  },
+  {
+   "platform": "Feishu",
+   "link": "share",
+   "url": "https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc\"}"
+   ],
+   "at": "2026-12-28T15:45:37+00:00"
+  },
+  {
+   "platform": "WPS KDocs",
+   "link": "share",
+   "url": "https://kdocs.cn/l/cnbijkiVyyyu",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [
+    "/bin/bash -lc 'curl -IL --max-time 20 https://kdocs.cn/l/cnbijkiVyyyu'"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://kdocs.cn/l/cnbijkiVyyyu\"}"
+   ],
+   "at": "2026-12-28T15:45:46+00:00"
+  }
+ ]
+}

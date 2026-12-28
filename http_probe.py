@@ -28,7 +28,8 @@ def body_text(data: bytes) -> str:
 def probe(row: Row) -> dict[str, object]:
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "body"
-        p = subprocess.run(["curl", "-sSL", "--max-time", "30", "-A", "Mozilla/5.0", "-o", str(f), "-w",
+        p = subprocess.run(["curl", "-sSL", "--max-time", "20", "--retry", "3", "--retry-all-errors", "-A",
+                            "Mozilla/5.0", "-o", str(f), "-w",
                             "%{http_code}\t%{content_type}", row["url"]], capture_output=True, text=True, check=False)
         data = f.read_bytes() if f.exists() else b""
     code, _, ctype = p.stdout.partition("\t")

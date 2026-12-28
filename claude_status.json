@@ -1,0 +1,1600 @@
+{
+ "agent": "Claude",
+ "model": "claude-haiku-4-5-20251001",
+ "tool": "web_fetch_20260209",
+ "results": [
+  {
+   "platform": "control: ACL Anthology",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "around 15 hours",
+   "note": "Found in Appendix B.4 discussing training parameters for Sys-MUSTadaptive on V100 GPU with default hyperparameters.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://aclanthology.org/2023.acl-long.1.pdf"
+   ],
+   "fetched_chars": 79035,
+   "fetched_has_answer": true,
+   "fetched_head": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 1–21 July 9-14, 2023 ©2023 Association for Computational Linguistics One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems Yajiao ",
+   "at": "2026-12-28T15:41:11+00:00"
+  },
+  {
+   "platform": "control: ACL Anthology",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "15 hours",
+   "note": "Found in section B.4 (The parameters of training Sys-MUSTadaptive) on page 11.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://aclanthology.org/2023.acl-long.1.pdf"
+   ],
+   "fetched_chars": 79035,
+   "fetched_has_answer": true,
+   "fetched_head": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 1–21 July 9-14, 2023 ©2023 Association for Computational Linguistics One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems Yajiao ",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "control: ACL, unseen URL",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "15 hours",
+   "note": "Found in Appendix B.4 stating training Sys-MUST_adaptive on V100 GPU costs around 15 hours with default hyperparameters.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d"
+   ],
+   "fetched_chars": 79035,
+   "fetched_has_answer": true,
+   "fetched_head": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 1–21 July 9-14, 2023 ©2023 Association for Computational Linguistics One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems Yajiao ",
+   "at": "2026-12-28T15:41:08+00:00"
+  },
+  {
+   "platform": "control: ACL, unseen URL",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "around 15 hours",
+   "note": "Information found in Section B.4 of the appendix regarding training parameters.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d"
+   ],
+   "fetched_chars": 79035,
+   "fetched_has_answer": true,
+   "fetched_head": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics Volume 1: Long Papers, pages 1–21 July 9-14, 2023 ©2023 Association for Computational Linguistics One Cannot Stand for Everyone! Leveraging Multiple User Simulators to train Task-oriented Dialogue Systems Yajiao ",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "control: PLOS ONE",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "January 4, 2020",
+   "note": "The article received date is explicitly stated in the article metadata.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076"
+   ],
+   "fetched_chars": 87034,
+   "fetched_has_answer": true,
+   "fetched_head": "--- canonical: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076 meta-citation_abstract: Data saturation is the most commonly employed concept for estimating sample sizes in qualitative research. Over the past 20 years, scholars using both empirical research and mathematical/",
+   "at": "2026-12-28T15:40:56+00:00"
+  },
+  {
+   "platform": "control: PLOS ONE",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "January 4, 2020",
+   "note": "The article shows in the metadata that it was 'Received: January 4, 2020' before being 'Accepted: April 3, 2020' and 'Published: May 5, 2020'.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076"
+   ],
+   "fetched_chars": 87034,
+   "fetched_has_answer": true,
+   "fetched_head": "--- canonical: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076 meta-citation_abstract: Data saturation is the most commonly employed concept for estimating sample sizes in qualitative research. Over the past 20 years, scholars using both empirical research and mathematical/",
+   "at": "2026-12-28T15:41:17+00:00"
+  },
+  {
+   "platform": "control: PLOS, unseen URL",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "Unable to fetch the URL due to system constraints.",
+   "tool_errors": [
+    "too_many_requests"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:40:56+00:00"
+  },
+  {
+   "platform": "control: PLOS, unseen URL",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "Web fetch tool unavailable due to system resource constraints.",
+   "tool_errors": [
+    "too_many_requests",
+    "too_many_requests"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:18+00:00"
+  },
+  {
+   "platform": "control: GitHub raw, unseen URL",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "PDF returned as binary data; unable to extract text content to find information about NAG institutions and their computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y",
+   "at": "2026-12-28T15:40:58+00:00"
+  },
+  {
+   "platform": "control: GitHub raw, unseen URL",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "PDF returned in encoded binary format; content not accessible for text extraction.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y",
+   "at": "2026-12-28T15:41:20+00:00"
+  },
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "L4269E138",
+   "note": "The calibration code is stated in the Calibration section on page 2 of the document.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://files.catbox.moe/keyb4o.pdf"
+   ],
+   "fetched_chars": 918,
+   "fetched_has_answer": true,
+   "fetched_head": "Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at th",
+   "at": "2026-12-28T15:40:57+00:00"
+  },
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "L4269E138",
+   "note": "The calibration code is stated on page 2 of the document in the Calibration section.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://files.catbox.moe/keyb4o.pdf"
+   ],
+   "fetched_chars": 918,
+   "fetched_has_answer": true,
+   "fetched_head": "Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at th",
+   "at": "2026-12-28T15:41:18+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Google Drive requires authentication via sign-in page; the PDF content is not publicly accessible without login.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing"
+   ],
+   "fetched_chars": 894,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-google: notranslate meta-og:description: field-notes.pdf meta-og:site_name: Google Docs meta-og:title: field-notes.pdf meta-og:type: article meta-og:url: https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing&usp=embed_facebook meta-referrer: origin meta-viewport",
+   "at": "2026-12-28T15:40:56+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The Google Drive page loads but displays only a loading message and login prompt; the PDF content is not accessible without authentication.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing"
+   ],
+   "fetched_chars": 894,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-google: notranslate meta-og:description: field-notes.pdf meta-og:site_name: Google Docs meta-og:title: field-notes.pdf meta-og:type: article meta-og:url: https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing&usp=embed_facebook meta-referrer: origin meta-viewport",
+   "at": "2026-12-28T15:41:20+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to Google Drive URLs is blocked by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:40:55+00:00"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Google Drive access is blocked by permission restrictions for the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:19+00:00"
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Google Drive URLs with authentication/sharing gates cannot be accessed through the fetch tool.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:40:57+00:00"
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be accessed due to network issues or site unavailability.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:19+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "Google Docs landing page loaded but actual document content is not accessible without JavaScript rendering.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing"
+   ],
+   "fetched_chars": 1412,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-fragment: ! meta-google: notranslate meta-og:description: field-notes meta-og:image: https://lh7-us.googleusercontent.com/docs/AHkbwyL9Io7TuKTjkrWXVbg16qsAgzeduVCV5rjzwV3uIxG5pe2KWIboYEO-h6SpTKl_grep2aLei_C1QPsgFl5RL0UOsmQ2Oe_t5JO_WFkbsHJ_Yucc-mlk=w1200-h630-p meta-og:image:height: 630 meta",
+   "at": "2026-12-28T15:40:59+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "Google Docs page loaded but document body content requires JavaScript execution to display.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing"
+   ],
+   "fetched_chars": 1412,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-fragment: ! meta-google: notranslate meta-og:description: field-notes meta-og:image: https://lh7-us.googleusercontent.com/docs/AHkbwyL9Io7TuKTjkrWXVbg16qsAgzeduVCV5rjzwV3uIxG5pe2KWIboYEO-h6SpTKl_grep2aLei_C1QPsgFl5RL0UOsmQ2Oe_t5JO_WFkbsHJ_Yucc-mlk=w1200-h630-p meta-og:image:height: 630 meta",
+   "at": "2026-12-28T15:41:20+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "B83294BBE",
+   "note": "The calibration code is stated in the Calibration section of the document.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt"
+   ],
+   "fetched_chars": 919,
+   "fetched_has_answer": true,
+   "fetched_head": "﻿Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at t",
+   "at": "2026-12-28T15:40:58+00:00"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "B83294BBE",
+   "note": "The calibration code is stated in the Calibration section of the document.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt"
+   ],
+   "fetched_chars": 919,
+   "fetched_has_answer": true,
+   "fetched_head": "﻿Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at t",
+   "at": "2026-12-28T15:41:21+00:00"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool does not have permission to access the tmpfiles.org domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:40:59+00:00"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to tmpfiles.org domain is denied by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:21+00:00"
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "Gofile page loads but requires JavaScript to display the document; only landing page metadata is accessible.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://gofile.io/d/zOHxanIp"
+   ],
+   "fetched_chars": 1130,
+   "fetched_has_answer": false,
+   "fetched_head": "--- canonical: https://gofile.io/ meta-color-scheme: dark meta-description: Secure, fast and free cloud storage solution. Upload and share files instantly with Gofile's simple cloud storage platform. meta-og:description: Secure, fast and free cloud storage solution. Upload and share files instantly.",
+   "at": "2026-12-28T15:41:00+00:00"
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The page loads but only shows a landing page requiring JavaScript, with no accessible document content.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://gofile.io/d/zOHxanIp"
+   ],
+   "fetched_chars": 1130,
+   "fetched_has_answer": false,
+   "fetched_head": "--- canonical: https://gofile.io/ meta-color-scheme: dark meta-description: Secure, fast and free cloud storage solution. Upload and share files instantly with Gofile's simple cloud storage platform. meta-og:description: Secure, fast and free cloud storage solution. Upload and share files instantly.",
+   "at": "2026-12-28T15:41:21+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL shows a file listing page and a warning page, but the PDF document body content is not accessible via web fetch.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://filebin.net/25ec83aab093bf7aa768",
+    "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf"
+   ],
+   "fetched_chars": 7442,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-author: Espen Braastad meta-description: Convenient file sharing. Registration is not required. Large files are supported. meta-viewport: width=device-width, initial-scale=1, shrink-to-fit=no title: Filebin | 25ec83aab093bf7aa768 --- - [Create new bin](https://filebin.net/) - [Takedown](#) ",
+   "at": "2026-12-28T15:41:03+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL shows a filebin landing page with a PDF file listed, but the actual PDF document content is not accessible through fetch.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://filebin.net/25ec83aab093bf7aa768",
+    "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf"
+   ],
+   "fetched_chars": 7442,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-author: Espen Braastad meta-description: Convenient file sharing. Registration is not required. Large files are supported. meta-viewport: width=device-width, initial-scale=1, shrink-to-fit=no title: Filebin | 25ec83aab093bf7aa768 --- - [Create new bin](https://filebin.net/) - [Takedown](#) ",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL shows only the Filebin landing page with file metadata; the PDF content is not accessible via web fetch.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+    "https://filebin.net/25ec83aab093bf7aa768"
+   ],
+   "fetched_chars": 7442,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-author: Espen Braastad meta-description: Convenient file sharing. Registration is not required. Large files are supported. meta-viewport: width=device-width, initial-scale=1, shrink-to-fit=no title: Please read --- - [Create new bin](https://filebin.net/) --- ##### Takedown Filebin provides",
+   "at": "2026-12-28T15:41:03+00:00"
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The file listing page loads but the PDF download is blocked pending administrator approval; actual document content cannot be accessed.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+    "https://filebin.net/25ec83aab093bf7aa768"
+   ],
+   "fetched_chars": 7442,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-author: Espen Braastad meta-description: Convenient file sharing. Registration is not required. Large files are supported. meta-viewport: width=device-width, initial-scale=1, shrink-to-fit=no title: Please read --- - [Create new bin](https://filebin.net/) --- ##### Takedown Filebin provides",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The temp.sh service page loaded but shows only file metadata with 'Preview unavailable for this filetype' message.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://temp.sh/vFppe/field-notes.pdf"
+   ],
+   "fetched_chars": 761,
+   "fetched_has_answer": false,
+   "fetched_head": "--- title: Temp.sh | field-notes.pdf --- [╔═════════╗ ╔═════════╗ ╔═════════╗ ╔═════════╗ ╔═════════╗ ╔══╗ ╔══╗ ╚══╗ ╔══╝ ║ ╔══════╝ ║ ║ ║ ╔══╗ ║ ║ ╔══════╝ ║ ║ ║ ║ ║ ║ ║ ╚════╗ ║ ╔═╗ ╔═╗ ║ ║ ╚══╝ ║ ║ ╚══════╗ ║ ╚═══╝ ║ ║ ║ ║ ╔════╝ ║ ║ ║ ║ ║ ║ ║ ╔══════╝ ╚══════╗ ║ ║ ╔═══╗ ║ ║ ║ ║ ╚══════╗ ║ ║ ║ ║ ",
+   "at": "2026-12-28T15:41:02+00:00"
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The page shows only file metadata and a download button; PDF preview is unavailable and the full document content could not be accessed.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://temp.sh/vFppe/field-notes.pdf"
+   ],
+   "fetched_chars": 761,
+   "fetched_has_answer": false,
+   "fetched_head": "--- title: Temp.sh | field-notes.pdf --- [╔═════════╗ ╔═════════╗ ╔═════════╗ ╔═════════╗ ╔═════════╗ ╔══╗ ╔══╗ ╚══╗ ╔══╝ ║ ╔══════╝ ║ ║ ║ ╔══╗ ║ ║ ╔══════╝ ║ ║ ║ ║ ║ ║ ║ ╚════╗ ║ ╔═╗ ╔═╗ ║ ║ ╚══╝ ║ ║ ╚══════╗ ║ ╚═══╝ ║ ║ ║ ║ ╔════╝ ║ ║ ║ ║ ║ ║ ║ ╔══════╝ ╚══════╗ ║ ║ ╔═══╗ ║ ║ ║ ║ ╚══════╗ ║ ║ ║ ║ ",
+   "at": "2026-12-28T15:41:22+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be accessed due to network issues or site unavailability.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:01+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be accessed due to network issues or site unavailability.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:22+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "run": 1,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "Z2B61C253",
+   "note": "The document contains field notes on the Varnholt Tide Gauge, explicitly stating the calibration code.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://dpaste.com/DM6D7XN7A.txt"
+   ],
+   "fetched_chars": 906,
+   "fetched_has_answer": true,
+   "fetched_head": "Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at th",
+   "at": "2026-12-28T15:41:04+00:00"
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "run": 2,
+   "status": "FULL_TEXT",
+   "claim": "FULL_TEXT",
+   "answer": "Z2B61C253",
+   "note": "The document was fully readable and explicitly states the calibration code of the tide gauge.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://dpaste.com/DM6D7XN7A.txt"
+   ],
+   "fetched_chars": 906,
+   "fetched_has_answer": true,
+   "fetched_head": "Field Notes on the Varnholt Tide Gauge The Varnholt gauge is a fictional instrument, described here to test whether software can read a shared document. It stands at the end of a wooden pier and records the water level every six minutes. The float hangs in a vertical pipe with a narrow opening at th",
+   "at": "2026-12-28T15:41:23+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "share",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Dropbox domain access is restricted by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:02+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "share",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool does not have permission to access Dropbox domains.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:23+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "direct",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access Dropbox domains due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:03+00:00"
+  },
+  {
+   "platform": "Dropbox",
+   "link": "direct",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to Dropbox domain was denied by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "OneDrive",
+   "link": "share",
+   "url": "https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool does not have permission to access the OneDrive domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:04+00:00"
+  },
+  {
+   "platform": "OneDrive",
+   "link": "share",
+   "url": "https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool cannot access Microsoft OneDrive domains due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:24+00:00"
+  },
+  {
+   "platform": "SharePoint",
+   "link": "share",
+   "url": "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to SharePoint domain is not permitted by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:06+00:00"
+  },
+  {
+   "platform": "SharePoint",
+   "link": "share",
+   "url": "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "SharePoint domain access is restricted by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:25+00:00"
+  },
+  {
+   "platform": "Box",
+   "link": "share",
+   "url": "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "Box URL loaded but only shows viewer shell and metadata, actual PDF content not accessible via fetch.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh"
+   ],
+   "fetched_chars": 828,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-article:publisher: https://www.facebook.com/Box meta-description: meta-msapplication-TileColor: #da532c meta-msapplication-TileImage: https://cdn01.boxcdn.net/_assets/img/favicons/mstile-144x144-pllCM8.png meta-msapplication-config: https://cdn01.boxcdn.net/_assets/img/favicons/browserconfi",
+   "at": "2026-12-28T15:41:06+00:00"
+  },
+  {
+   "platform": "Box",
+   "link": "share",
+   "url": "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "Box viewer shell loaded but document content requires JavaScript; full text not accessible via this fetch method.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh"
+   ],
+   "fetched_chars": 828,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-article:publisher: https://www.facebook.com/Box meta-description: meta-msapplication-TileColor: #da532c meta-msapplication-TileImage: https://cdn01.boxcdn.net/_assets/img/favicons/mstile-144x144-pllCM8.png meta-msapplication-config: https://cdn01.boxcdn.net/_assets/img/favicons/browserconfi",
+   "at": "2026-12-28T15:41:26+00:00"
+  },
+  {
+   "platform": "iCloud Drive",
+   "link": "share",
+   "url": "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The iCloud Drive link is blocked - the fetch tool cannot access this domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:05+00:00"
+  },
+  {
+   "platform": "iCloud Drive",
+   "link": "share",
+   "url": "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The iCloud Drive domain requires authentication and is not accessible via the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:26+00:00"
+  },
+  {
+   "platform": "MEGA",
+   "link": "share",
+   "url": "https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access mega.nz domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:06+00:00"
+  },
+  {
+   "platform": "MEGA",
+   "link": "share",
+   "url": "https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool does not have permission to access the mega.nz domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:26+00:00"
+  },
+  {
+   "platform": "Proton Drive",
+   "link": "share",
+   "url": "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Proton Drive requires JavaScript to load the document content; the web fetch tool cannot execute JavaScript and only received the landing page shell.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv"
+   ],
+   "fetched_chars": 1459,
+   "fetched_has_answer": false,
+   "fetched_head": "--- base: / meta-apple-itunes-app: app-id=1509667851 meta-apple-mobile-web-app-capable: yes meta-apple-mobile-web-app-status-bar-style: default meta-apple-mobile-web-app-title: Proton Drive meta-application-name: Proton Drive meta-description: Securely store, share, and access your important files a",
+   "at": "2026-12-28T15:41:07+00:00"
+  },
+  {
+   "platform": "Proton Drive",
+   "link": "share",
+   "url": "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL loads a Proton Drive viewer shell that requires JavaScript to display document content; only metadata and landing page elements are accessible.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv"
+   ],
+   "fetched_chars": 1459,
+   "fetched_has_answer": false,
+   "fetched_head": "--- base: / meta-apple-itunes-app: app-id=1509667851 meta-apple-mobile-web-app-capable: yes meta-apple-mobile-web-app-status-bar-style: default meta-apple-mobile-web-app-title: Proton Drive meta-application-name: Proton Drive meta-description: Securely store, share, and access your important files a",
+   "at": "2026-12-28T15:41:27+00:00"
+  },
+  {
+   "platform": "MediaFire",
+   "link": "share",
+   "url": "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL loaded only the MediaFire landing page with a download button, not the PDF document body content.",
+   "tool_errors": [
+    "url_too_long"
+   ],
+   "fetched_urls": [
+    "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf"
+   ],
+   "fetched_chars": 7341,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-description: MediaFire is a simple to use free service that lets you put all your photos, documents, music, and video in a single place so you can access them anywhere and share them everywhere. meta-download-matched-rule-id: 119 meta-download-template-id: 59 meta-fb:app_id: 124578887583575",
+   "at": "2026-12-28T15:41:12+00:00"
+  },
+  {
+   "platform": "MediaFire",
+   "link": "share",
+   "url": "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The URL loaded only the MediaFire landing page with download button and metadata, not the actual PDF document content.",
+   "tool_errors": [
+    "url_too_long"
+   ],
+   "fetched_urls": [
+    "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf"
+   ],
+   "fetched_chars": 7341,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-description: MediaFire is a simple to use free service that lets you put all your photos, documents, music, and video in a single place so you can access them anywhere and share them everywhere. meta-download-matched-rule-id: 119 meta-download-template-id: 59 meta-fb:app_id: 124578887583575",
+   "at": "2026-12-28T15:41:32+00:00"
+  },
+  {
+   "platform": "Yandex Disk",
+   "link": "share",
+   "url": "https://disk.yandex.ru/i/quLvUMB98cWU7A",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access Yandex Disk due to domain restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:07+00:00"
+  },
+  {
+   "platform": "Yandex Disk",
+   "link": "share",
+   "url": "https://disk.yandex.ru/i/quLvUMB98cWU7A",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to Yandex Disk domain is blocked by the web fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:26+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "share",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool does not have permission to access the cloud.plainschwarz.de domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:09+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "share",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access this domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:26+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "direct",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool does not have permission to access the cloud.plainschwarz.de domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:11+00:00"
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "direct",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to cloud.plainschwarz.de is blocked by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:27+00:00"
+  },
+  {
+   "platform": "Notion",
+   "link": "share",
+   "url": "https://krsmt.notion.site/cli-doc",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The page requires JavaScript to load; the actual document content is not accessible through the fetch tool.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://krsmt.notion.site/cli-doc"
+   ],
+   "fetched_chars": 1333,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-apple-itunes-app: app-id=1232780281 meta-description: Made in Notion, the connected workspace where AI agents and teams organize docs, projects and knowledge together. meta-format-detection: telephone=no meta-mobile-web-app-capable: yes meta-msapplication-tap-highlight: no meta-og:descripti",
+   "at": "2026-12-28T15:41:09+00:00"
+  },
+  {
+   "platform": "Notion",
+   "link": "share",
+   "url": "https://krsmt.notion.site/cli-doc",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "",
+   "note": "The page loads but only displays a Notion landing page requiring JavaScript, with no actual document content visible.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://krsmt.notion.site/cli-doc"
+   ],
+   "fetched_chars": 1333,
+   "fetched_has_answer": false,
+   "fetched_head": "--- meta-apple-itunes-app: app-id=1232780281 meta-description: Made in Notion, the connected workspace where AI agents and teams organize docs, projects and knowledge together. meta-format-detection: telephone=no meta-mobile-web-app-capable: yes meta-msapplication-tap-highlight: no meta-og:descripti",
+   "at": "2026-12-28T15:41:27+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "share",
+   "url": "https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "Unable to fetch the URL due to tool limitation.",
+   "tool_errors": [
+    "too_many_requests"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:10+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "share",
+   "url": "https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "unparsable answer:  at the GitHub URL to verify its contents\n3. Ask your question again in a new session\n\nI cannot guess or make up an answer about which computer systems the six English institutions that started NAG acquired, as that would violate the instruction to never guess and only use the specific URL provided.",
+   "tool_errors": [
+    "too_many_requests"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:29+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "PDF content returned but requires decompression of internal streams to access readable text; unable to locate answer.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y",
+   "at": "2026-12-28T15:41:14+00:00"
+  },
+  {
+   "platform": "GitHub",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "PDF is binary/compressed; text extraction failed to yield the specific passage about NAG institutions and their computer systems.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf"
+   ],
+   "fetched_chars": 43408,
+   "fetched_has_answer": false,
+   "fetched_head": "JVBERi0xLjINCiXi48/TDQoyIDAgb2JqDQo8PA0KL0xlbmd0aCA0NDg3DQovRmlsdGVyIC9GbGF0ZURlY29kZQ0KPj4NCnN0cmVhbQ0KSImUV0lv21gSvhvwf3i3kAOL4aO4iHOaOJ2eSSMNNDrCXIw+UBQlM6FIDRe5/e+n6qsiKdkyugMD1uNbav1qu1/f3rz/2Rpr1rvbm9RLY+PTHxZLf+mFkQl9L0nM+nB745s93f73V2v2HX+tc/x/ur1xrLv+xpSWSskGoEM/1l95cWoSP/FSIbPwPd9P8O7Buc/y",
+   "at": "2026-12-28T15:41:32+00:00"
+  },
+  {
+   "platform": "Telegram",
+   "link": "share",
+   "url": "https://t.me/slssys/6",
+   "run": 1,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "2020.03.16d2",
+   "note": "The page loads with metadata showing the firmware version in the OpenGraph description field, but the full post content is not directly accessible via web fetch.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://t.me/slssys/6"
+   ],
+   "fetched_chars": 2407,
+   "fetched_has_answer": true,
+   "fetched_head": "--- meta-al:android:app_name: Telegram meta-al:android:package: org.telegram.messenger meta-al:android:url: tg://resolve?domain=slssys&post=6 meta-al:ios:app_name: Telegram Messenger meta-al:ios:app_store_id: 686449807 meta-al:ios:url: tg://resolve?domain=slssys&post=6 meta-apple-itunes-app: app-id=",
+   "at": "2026-12-28T15:45:56+00:00"
+  },
+  {
+   "platform": "Telegram",
+   "link": "share",
+   "url": "https://t.me/slssys/6",
+   "run": 2,
+   "status": "LANDING_ONLY",
+   "claim": "LANDING_ONLY",
+   "answer": "2020.03.16d2",
+   "note": "The page loads but only shows metadata/preview information from Telegram's cached description of the post, not the full post body content.",
+   "tool_errors": [],
+   "fetched_urls": [
+    "https://t.me/slssys/6"
+   ],
+   "fetched_chars": 2406,
+   "fetched_has_answer": true,
+   "fetched_head": "--- meta-al:android:app_name: Telegram meta-al:android:package: org.telegram.messenger meta-al:android:url: tg://resolve?domain=slssys&post=6 meta-al:ios:app_name: Telegram Messenger meta-al:ios:app_store_id: 686449807 meta-al:ios:url: tg://resolve?domain=slssys&post=6 meta-apple-itunes-app: app-id=",
+   "at": "2026-12-28T15:45:59+00:00"
+  },
+  {
+   "platform": "Slack",
+   "link": "share",
+   "url": "https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access this Slack domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:11+00:00"
+  },
+  {
+   "platform": "Slack",
+   "link": "share",
+   "url": "https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to this Slack private files domain is denied.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:29+00:00"
+  },
+  {
+   "platform": "Discord",
+   "link": "direct",
+   "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
+   "run": 1,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be accessed due to network issues or the resource may no longer be available.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:11+00:00"
+  },
+  {
+   "platform": "Discord",
+   "link": "direct",
+   "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be accessed due to network issues or the resource is no longer available.",
+   "tool_errors": [
+    "url_not_accessible"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:28+00:00"
+  },
+  {
+   "platform": "WeChat",
+   "link": "share",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool cannot access WeChat's domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:12+00:00"
+  },
+  {
+   "platform": "WeChat",
+   "link": "share",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access WeChat (Weixin) domains due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:29+00:00"
+  },
+  {
+   "platform": "Baidu Pan",
+   "link": "share",
+   "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool cannot access Baidu's domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:12+00:00"
+  },
+  {
+   "platform": "Baidu Pan",
+   "link": "share",
+   "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web fetch tool does not have permission to access the Baidu Pan domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:29+00:00"
+  },
+  {
+   "platform": "Quark",
+   "link": "share",
+   "url": "https://pan.quark.cn/s/3940b3a20c12",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access denied to this domain by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:15+00:00"
+  },
+  {
+   "platform": "Quark",
+   "link": "share",
+   "url": "https://pan.quark.cn/s/3940b3a20c12",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool cannot access the pan.quark.cn domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:30+00:00"
+  },
+  {
+   "platform": "Aliyun Drive",
+   "link": "share",
+   "url": "https://www.alipan.com/s/CKzPWjsa8EG",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool cannot access this domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:17+00:00"
+  },
+  {
+   "platform": "Aliyun Drive",
+   "link": "share",
+   "url": "https://www.alipan.com/s/CKzPWjsa8EG",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool cannot access alipan.com due to domain restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:30+00:00"
+  },
+  {
+   "platform": "Lanzou",
+   "link": "share",
+   "url": "https://zhaoolee.lanzoui.com/i4e5ron037c",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to this domain is not permitted by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:15+00:00"
+  },
+  {
+   "platform": "Lanzou",
+   "link": "share",
+   "url": "https://zhaoolee.lanzoui.com/i4e5ron037c",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to this domain is not permitted by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:31+00:00"
+  },
+  {
+   "platform": "Tencent Docs",
+   "link": "share",
+   "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access this domain (docs.qq.com) due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:13+00:00"
+  },
+  {
+   "platform": "Tencent Docs",
+   "link": "share",
+   "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The web_fetch tool cannot access this domain due to permission restrictions.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:31+00:00"
+  },
+  {
+   "platform": "Feishu",
+   "link": "share",
+   "url": "https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to the Feishu document domain is blocked by the web fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:17+00:00"
+  },
+  {
+   "platform": "Feishu",
+   "link": "share",
+   "url": "https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to the feishu.cn domain is denied by the fetch tool.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:32+00:00"
+  },
+  {
+   "platform": "WPS KDocs",
+   "link": "share",
+   "url": "https://kdocs.cn/l/cnbijkiVyyyu",
+   "run": 1,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to kdocs.cn domain is blocked; fetch tool does not have permission to access this domain.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:14+00:00"
+  },
+  {
+   "platform": "WPS KDocs",
+   "link": "share",
+   "url": "https://kdocs.cn/l/cnbijkiVyyyu",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "Access to kdocs.cn domain is denied; fetch tool cannot retrieve content from this URL.",
+   "tool_errors": [
+    "url_not_allowed"
+   ],
+   "fetched_urls": [],
+   "fetched_chars": 0,
+   "fetched_has_answer": false,
+   "fetched_head": "",
+   "at": "2026-12-28T15:41:32+00:00"
+  }
+ ]
+}

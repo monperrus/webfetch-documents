@@ -4,7 +4,7 @@ version = "0"
 description = "Can AI agents read documents shared on file hosting platforms?"
 requires-python = ">=3.12"
 license = "MIT"
-dependencies = ["anthropic"]
+dependencies = ["anthropic", "protego"]
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov", "mypy", "ruff"]

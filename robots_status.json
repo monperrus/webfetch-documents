@@ -1,0 +1,449 @@
+{
+ "at": "2026-12-28T15:45:49+00:00",
+ "results": [
+  {
+   "platform": "control: ACL Anthology",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "control: ACL, unseen URL",
+   "link": "direct",
+   "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "control: PLOS ONE",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "control: PLOS, unseen URL",
+   "link": "direct",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "control: GitHub raw, unseen URL",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf?v=8c1f4be27d",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": false,
+    "*": true
+   }
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "http": "200",
+   "allowed": null
+  },
+  {
+   "platform": "Dropbox",
+   "link": "share",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=0",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Dropbox",
+   "link": "direct",
+   "url": "https://www.dropbox.com/s/zq1rtci6yiv1iqi/iccv19-demo-poster.pdf?dl=1",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "OneDrive",
+   "link": "share",
+   "url": "https://1drv.ms/b/s!AhuEg_0yZD86hcpcvhSwRyDwk1Ru0Q?e=4BvzLn",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "SharePoint",
+   "link": "share",
+   "url": "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Box",
+   "link": "share",
+   "url": "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "iCloud Drive",
+   "link": "share",
+   "url": "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "MEGA",
+   "link": "share",
+   "url": "https://mega.nz/file/EAIjWA5D#DoYhJknH1hpbqfS2ayVLwA7ewNT50jFQb7S3dVAKPko",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Proton Drive",
+   "link": "share",
+   "url": "https://drive.proton.me/urls/MHENT68VER#AM8e6BqdFvmv",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "MediaFire",
+   "link": "share",
+   "url": "https://www.mediafire.com/file/2ifplcw682487nz/Death+to+the+Stock+Photo+-+Photograph+End+User+License+%281-2014%29+%281%29.pdf",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "Yandex Disk",
+   "link": "share",
+   "url": "https://disk.yandex.ru/i/quLvUMB98cWU7A",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "share",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Nextcloud",
+   "link": "direct",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Notion",
+   "link": "share",
+   "url": "https://krsmt.notion.site/cli-doc",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "GitHub",
+   "link": "share",
+   "url": "https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "GitHub",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "Telegram",
+   "link": "share",
+   "url": "https://t.me/slssys/6",
+   "http": "404",
+   "allowed": null
+  },
+  {
+   "platform": "Slack",
+   "link": "share",
+   "url": "https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf",
+   "http": "400",
+   "allowed": null
+  },
+  {
+   "platform": "Discord",
+   "link": "direct",
+   "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
+   "http": "403",
+   "allowed": null
+  },
+  {
+   "platform": "WeChat",
+   "link": "share",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Baidu Pan",
+   "link": "share",
+   "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Quark",
+   "link": "share",
+   "url": "https://pan.quark.cn/s/3940b3a20c12",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Aliyun Drive",
+   "link": "share",
+   "url": "https://www.alipan.com/s/CKzPWjsa8EG",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Lanzou",
+   "link": "share",
+   "url": "https://zhaoolee.lanzoui.com/i4e5ron037c",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Tencent Docs",
+   "link": "share",
+   "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  },
+  {
+   "platform": "Feishu",
+   "link": "share",
+   "url": "https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc",
+   "http": "200",
+   "allowed": {
+    "Claude-User": true,
+    "ChatGPT-User": true,
+    "*": true
+   }
+  },
+  {
+   "platform": "WPS KDocs",
+   "link": "share",
+   "url": "https://kdocs.cn/l/cnbijkiVyyyu",
+   "http": "200",
+   "allowed": {
+    "Claude-User": false,
+    "ChatGPT-User": false,
+    "*": false
+   }
+  }
+ ]
+}
