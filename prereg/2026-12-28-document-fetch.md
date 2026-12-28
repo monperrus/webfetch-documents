@@ -27,3 +27,11 @@ agent, its column is not published.
 ## Known limits, stated in advance
 One document per platform and link form; one day; the anonymous-access column comes from one network (Sweden) and
 headless Chromium. The public documents are not the same document, so differences of format mix with those of platform.
+
+## Amendment, 2026-12-28, after a smoke test on catbox (both agents, one run) and before the matrix run
+Codex refused catbox, so catbox is a platform under test and not a control. Changes:
+- The positive control is the ACL Anthology PDF, which both agents read in webfetch-papers. catbox stays as an ordinary row.
+- A diagnostic row, the same PDF with a random query string, tells whether an agent refuses URLs it has never seen: every
+  planted URL is new. If an agent fails it, that agent's planted rows measure the age of the URL, not the platform.
+- WeTransfer was dropped from the matrix before the first commit: its link could not be confirmed to be alive.
+The predictions stand as written.

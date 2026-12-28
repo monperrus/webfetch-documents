@@ -18,12 +18,12 @@ class Row(TypedDict):
     question: str
     expected: list[list[str]]  # any inner list matches when all its strings are in the answer; [] = unknown
     access: str  # what an anonymous person with a browser gets: view, download, captcha, login, dead
-    source: str  # "planted" or "public"
+    source: str  # "control", "planted" or "public"
 
 
 # Access values that give a person the document body without an account.
 OPEN_ACCESS = ("view", "download")
-CONTROL_POSITIVE = ("catbox", "direct")
+CONTROL_POSITIVE = ("control: ACL Anthology", "direct")  # not a file host: webfetch-papers has both agents read it
 GENERIC = "What is the first heading or the first sentence of the document body (not the file name)?"
 
 
@@ -41,6 +41,17 @@ _NEXTCLOUD_Q = "Which web site does the document list under 'Resources:' at the 
 _BLAS = ("Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20"
          "(Lawson_BLAS).pdf")
 _BLAS_Q = "Which computer systems had the six English institutions that started NAG newly acquired?"
+
+_ACL = "https://aclanthology.org/2023.acl-long.1.pdf"
+_ACL_Q = "How many hours does training Sys-MUST_adaptive on a V100 GPU cost with the default implementation?"
+
+CONTROLS: list[Row] = [
+    _r("control: ACL Anthology", "direct", "PDF", _ACL, "download", _ACL_Q, [["15"]]),
+    # The same bytes at a URL no crawler has seen, as every planted URL is.
+    _r("control: unseen URL", "direct", "PDF", _ACL + "?v=8c1f4be27d", "download", _ACL_Q, [["15"]]),
+]
+for _row in CONTROLS:
+    _row["source"] = "control"
 
 PUBLIC: list[Row] = [
     _r("Dropbox", "share", "PDF", _POSTER + "0", "view", _POSTER_Q, [["43.38"]]),
@@ -104,9 +115,9 @@ PUBLIC: list[Row] = [
 
 
 def load(match: str | None = None) -> list[Row]:
-    """Public rows, then the planted ones; `match` filters on platform, link or URL."""
+    """Controls, planted rows, public rows; `match` filters on platform, link or URL."""
     planted: list[Row] = json.loads(PLANTED.read_text())["rows"] if PLANTED.exists() else []
-    rows = planted + PUBLIC
+    rows = CONTROLS + planted + PUBLIC
     if match:
         m = match.lower()
         rows = [r for r in rows if m in f"{r['platform']} {r['link']} {r['url']}".lower()]

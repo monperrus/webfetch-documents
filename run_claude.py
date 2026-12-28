@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import base64
 import json
-import subprocess
 import time
 from pathlib import Path
 from typing import Any
@@ -18,6 +17,7 @@ import anthropic
 import runs
 from grading import PROMPT, matches, parse
 from matrix import HERE, Row
+from pdf import pdf_text
 
 MODEL = "claude-haiku-4-5-20251001"
 TOOL = {"type": "web_fetch_20260209", "name": "web_fetch", "allowed_callers": ["direct"], "max_uses": 3}
@@ -34,10 +34,7 @@ def client() -> anthropic.Anthropic:
 def document_text(source: dict[str, str]) -> str:
     if source["type"] != "base64":
         return source["data"]
-    p = subprocess.run(["pdftotext", "-", "-"], input=base64.b64decode(source["data"]), capture_output=True, check=False)
-    if p.returncode != 0:
-        return f"[pdftotext failed: {p.stderr.decode(errors='replace')[:200]}]"
-    return p.stdout.decode(errors="replace")
+    return pdf_text(base64.b64decode(source["data"]))
 
 
 def fetch(row: Row) -> runs.Record:
@@ -53,7 +50,7 @@ def fetch(row: Row) -> runs.Record:
                 raise  # the harness failed, not the site
             said = json.dumps({"status": "ERROR", "answer": "", "note": f"API error: {str(e)[:200]}"})
             break
-        blocks: list[Any] = r.to_dict()["content"]  # type: ignore[assignment]  # dicts: old SDKs do not type web_fetch
+        blocks: list[Any] = r.to_dict(warnings=False)["content"]  # type: ignore[assignment]  # dicts: old SDKs do not type web_fetch
         for b in blocks:
             if b["type"] == "web_fetch_tool_result":
                 if b["content"]["type"] == "web_fetch_tool_result_error":

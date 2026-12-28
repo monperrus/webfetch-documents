@@ -16,15 +16,13 @@ from pathlib import Path
 
 from grading import matches
 from matrix import HERE, Row, load
+from pdf import pdf_text
 
 
 def body_text(data: bytes) -> str:
     if data[:4] != b"%PDF":
         return html.unescape(re.sub(r"<[^>]+>", "", data.decode("utf-8", "replace")))
-    p = subprocess.run(["pdftotext", "-", "-"], input=data, capture_output=True, check=False)
-    if p.returncode != 0:
-        raise RuntimeError(f"pdftotext: {p.stderr.decode(errors='replace')[:200]}")
-    return p.stdout.decode(errors="replace")
+    return pdf_text(data)
 
 
 def probe(row: Row) -> dict[str, object]:

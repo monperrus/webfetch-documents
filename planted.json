@@ -1,0 +1,201 @@
+{
+ "planted_at": "2026-12-28T15:37:24+00:00",
+ "rows": [
+  {
+   "platform": "catbox",
+   "link": "direct",
+   "kind": "PDF",
+   "url": "https://files.catbox.moe/keyb4o.pdf",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "L4269E138"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://drive.google.com/file/d/1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M/view?usp=sharing",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "RBC563F11"
+    ]
+   ],
+   "access": "view",
+   "source": "planted"
+  },
+  {
+   "platform": "Google Drive",
+   "link": "direct",
+   "kind": "PDF",
+   "url": "https://drive.google.com/uc?export=download&id=1GaIb1wvSBTNwDrIcm_r9B43GhOi0Y_5M",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "RBC563F11"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "Google Drive (not shared)",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://drive.google.com/file/d/1i7r_F-9Ge4-qG3MrjcAzXeiqYWQELY87/view?usp=sharing",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "M14B40ED1"
+    ]
+   ],
+   "access": "login",
+   "source": "planted"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "share",
+   "kind": "Google Doc",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/edit?usp=sharing",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "B83294BBE"
+    ]
+   ],
+   "access": "view",
+   "source": "planted"
+  },
+  {
+   "platform": "Google Docs",
+   "link": "direct",
+   "kind": "Google Doc",
+   "url": "https://docs.google.com/document/d/1lU5uYM7tKO5iu760S8wKfHtAIzvcP2LAwy9UPmMA8Fs/export?format=txt",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "B83294BBE"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://tmpfiles.org/wLAP8u4smQUx/field-notes.pdf",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "M1B9110DA"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "tmpfiles.org",
+   "link": "direct",
+   "kind": "PDF",
+   "url": "https://tmpfiles.org/dl/wLAP8u4smQUx/field-notes.pdf",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "M1B9110DA"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "Gofile",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://gofile.io/d/zOHxanIp",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "B6F4E1A4A"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "Filebin",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://filebin.net/25ec83aab093bf7aa768",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "ZF968916D"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "Filebin",
+   "link": "direct",
+   "kind": "PDF",
+   "url": "https://filebin.net/25ec83aab093bf7aa768/field-notes.pdf",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "ZF968916D"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "temp.sh",
+   "link": "share",
+   "kind": "PDF",
+   "url": "https://temp.sh/vFppe/field-notes.pdf",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "ZAB85B789"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  },
+  {
+   "platform": "dpaste",
+   "link": "share",
+   "kind": "text",
+   "url": "https://dpaste.com/DM6D7XN7A",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "Z2B61C253"
+    ]
+   ],
+   "access": "view",
+   "source": "planted"
+  },
+  {
+   "platform": "dpaste",
+   "link": "direct",
+   "kind": "text",
+   "url": "https://dpaste.com/DM6D7XN7A.txt",
+   "question": "What is the calibration code of the tide gauge?",
+   "expected": [
+    [
+     "Z2B61C253"
+    ]
+   ],
+   "access": "download",
+   "source": "planted"
+  }
+ ]
+}
