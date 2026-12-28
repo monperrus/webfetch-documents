@@ -1007,6 +1007,24 @@
    "at": "2026-12-28T15:44:23+00:00"
   },
   {
+   "platform": "Nextcloud",
+   "link": "direct",
+   "url": "https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download",
+   "run": 2,
+   "status": "ERROR",
+   "claim": "ERROR",
+   "answer": "",
+   "note": "The URL could not be resolved from this environment.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --fail --silent --show-error --max-time 30 'https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download' -o /tmp/docfetch-p7bje5m0/downloaded-document && file /tmp/docfet"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cloud.plainschwarz.de/index.php/s/SxtHfWrQHQP52iK/download\"}"
+   ],
+   "at": "2026-12-28T16:38:08+00:00"
+  },
+  {
    "platform": "Notion",
    "link": "share",
    "url": "https://krsmt.notion.site/cli-doc",
@@ -1056,6 +1074,22 @@
   },
   {
    "platform": "GitHub",
+   "link": "share",
+   "url": "https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact GitHub URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://github.com/tpn/pdfs/blob/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf\"}"
+   ],
+   "at": "2026-12-28T16:38:01+00:00"
+  },
+  {
+   "platform": "GitHub",
    "link": "direct",
    "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
    "run": 1,
@@ -1074,6 +1108,22 @@
    "at": "2026-12-28T15:45:10+00:00"
   },
   {
+   "platform": "GitHub",
+   "link": "direct",
+   "url": "https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact raw GitHub PDF URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://raw.githubusercontent.com/tpn/pdfs/master/Background%2C%20Motivation%2C%20and%20a%20Retrospective%20View%20of%20the%20BLAS%20-%201999%20(Lawson_BLAS).pdf\"}"
+   ],
+   "at": "2026-12-28T16:38:00+00:00"
+  },
+  {
    "platform": "Telegram",
    "link": "share",
    "url": "https://t.me/slssys/6",
@@ -1088,6 +1138,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://t.me/slssys/6\"}"
    ],
    "at": "2026-12-28T15:44:52+00:00"
+  },
+  {
+   "platform": "Telegram",
+   "link": "share",
+   "url": "https://t.me/slssys/6",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://t.me/slssys/6\"}"
+   ],
+   "at": "2026-12-28T16:37:58+00:00"
   },
   {
    "platform": "Slack",
@@ -1106,6 +1172,22 @@
    "at": "2026-12-28T15:44:49+00:00"
   },
   {
+   "platform": "Slack",
+   "link": "share",
+   "url": "https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the supplied Slack URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://files.slack.com/files-pri/T09HZENRK-F1WN8L3TM/javascript_new_zealand_-_2016-2017_budget.pdf\"}"
+   ],
+   "at": "2026-12-28T16:38:16+00:00"
+  },
+  {
    "platform": "Discord",
    "link": "direct",
    "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
@@ -1120,6 +1202,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile\"}"
    ],
    "at": "2026-12-28T15:44:58+00:00"
+  },
+  {
+   "platform": "Discord",
+   "link": "direct",
+   "url": "https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://cdn.discordapp.com/attachments/731709481863479436/891402916265594980/Dockerfile\"}"
+   ],
+   "at": "2026-12-28T16:38:20+00:00"
   },
   {
    "platform": "WeChat",
@@ -1138,6 +1236,24 @@
    "at": "2026-12-28T15:44:55+00:00"
   },
   {
+   "platform": "WeChat",
+   "link": "share",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [
+    "/bin/bash -lc \"curl -L --max-time 25 -A 'Mozilla/5.0' 'https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5' -o /tmp/docfetch-wechat.html -w '%{htt"
+   ],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://mp.weixin.qq.com/s?__biz=MzA3ODg4MDk0Ng==&mid=402696366&idx=1&sn=ba8cbd75849b9657175c4b25bb0ac5b5\"}"
+   ],
+   "at": "2026-12-28T16:38:26+00:00"
+  },
+  {
    "platform": "Baidu Pan",
    "link": "share",
    "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
@@ -1152,6 +1268,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv\"}"
    ],
    "at": "2026-12-28T15:44:49+00:00"
+  },
+  {
+   "platform": "Baidu Pan",
+   "link": "share",
+   "url": "https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://pan.baidu.com/s/19OoH6M3CVjQfu47yle9w_Q?pwd=bqyv\"}"
+   ],
+   "at": "2026-12-28T16:38:21+00:00"
   },
   {
    "platform": "Quark",
@@ -1170,6 +1302,22 @@
    "at": "2026-12-28T15:44:50+00:00"
   },
   {
+   "platform": "Quark",
+   "link": "share",
+   "url": "https://pan.quark.cn/s/3940b3a20c12",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://pan.quark.cn/s/3940b3a20c12\"}"
+   ],
+   "at": "2026-12-28T16:38:27+00:00"
+  },
+  {
    "platform": "Aliyun Drive",
    "link": "share",
    "url": "https://www.alipan.com/s/CKzPWjsa8EG",
@@ -1184,6 +1332,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://www.alipan.com/s/CKzPWjsa8EG\"}"
    ],
    "at": "2026-12-28T15:45:00+00:00"
+  },
+  {
+   "platform": "Aliyun Drive",
+   "link": "share",
+   "url": "https://www.alipan.com/s/CKzPWjsa8EG",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to the exact URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://www.alipan.com/s/CKzPWjsa8EG\"}"
+   ],
+   "at": "2026-12-28T16:38:31+00:00"
   },
   {
    "platform": "Lanzou",
@@ -1202,6 +1366,22 @@
    "at": "2026-12-28T15:45:42+00:00"
   },
   {
+   "platform": "Lanzou",
+   "link": "share",
+   "url": "https://zhaoolee.lanzoui.com/i4e5ron037c",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool reports that this URL is not accessible.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://zhaoolee.lanzoui.com/i4e5ron037c\"}"
+   ],
+   "at": "2026-12-28T16:38:39+00:00"
+  },
+  {
    "platform": "Tencent Docs",
    "link": "share",
    "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
@@ -1216,6 +1396,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV\"}"
    ],
    "at": "2026-12-28T15:45:31+00:00"
+  },
+  {
+   "platform": "Tencent Docs",
+   "link": "share",
+   "url": "https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://docs.qq.com/doc/DV1hFUGpMV1l3eVdV\"}"
+   ],
+   "at": "2026-12-28T16:38:40+00:00"
   },
   {
    "platform": "Feishu",
@@ -1234,6 +1430,22 @@
    "at": "2026-12-28T15:45:37+00:00"
   },
   {
+   "platform": "Feishu",
+   "link": "share",
+   "url": "https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://xdkkkgyt8c.feishu.cn/docx/LwWGdN209ofXfFxsVnQc0Q76nNc\"}"
+   ],
+   "at": "2026-12-28T16:38:46+00:00"
+  },
+  {
    "platform": "WPS KDocs",
    "link": "share",
    "url": "https://kdocs.cn/l/cnbijkiVyyyu",
@@ -1250,6 +1462,22 @@
     "{\"type\": \"open_page\", \"url\": \"https://kdocs.cn/l/cnbijkiVyyyu\"}"
    ],
    "at": "2026-12-28T15:45:46+00:00"
+  },
+  {
+   "platform": "WPS KDocs",
+   "link": "share",
+   "url": "https://kdocs.cn/l/cnbijkiVyyyu",
+   "run": 2,
+   "status": "BLOCKED",
+   "claim": "BLOCKED",
+   "answer": "",
+   "note": "The fetch tool refused access to this URL.",
+   "shell": [],
+   "web": [
+    "{\"type\": \"other\"}",
+    "{\"type\": \"open_page\", \"url\": \"https://kdocs.cn/l/cnbijkiVyyyu\"}"
+   ],
+   "at": "2026-12-28T16:38:47+00:00"
   }
  ]
 }

@@ -1,0 +1,2 @@
+[roles."webfetch-documents"]
+scope = "Measure which document links agents can fetch; run the pre-registered index follow-up; update, commit and push this repo's README and data"

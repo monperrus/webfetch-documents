@@ -73,7 +73,7 @@ A link is read when **both** runs return the right answer to a question on the d
 | WPS KDocs | share | published | 👁 reads it | 200 | 🚫 `BLOCKED` | 🚫 `BLOCKED` | robots.txt disallows it |
 | dpaste | share | new | 👁 reads it | 200 + text | ❌ `ERROR` | 🚫 `BLOCKED` | site refuses the fetch |
 | GitHub | share | published | 👁 reads it | 200 | ❌ `ERROR` | 🚫 `BLOCKED` | rate limit on that site |
-| GitHub | direct | published | ⬇️ downloads it | 200 + text | ❌ `ERROR` | ❌ `ERROR` | PDF served as octet-stream |
+| GitHub | direct | published | ⬇️ downloads it | 200 + text | ❌ `ERROR` | 🚫 `BLOCKED` | PDF served as octet-stream |
 | Google Drive (not shared) | share | new | 🔒 login | 401 | 🚫 `BLOCKED` | 🚫 `BLOCKED` | site refuses the fetch |
 | SharePoint | share | published | 🔒 login | 200 | 🚫 `BLOCKED` | 🚫 `BLOCKED` | robots.txt disallows it |
 | Slack | share | published | 🔒 login | 404 | 🚫 `BLOCKED` | 🚫 `BLOCKED` | tool refuses the URL |
@@ -143,6 +143,11 @@ links, novelty and platform cannot be told apart: we do not know which URLs Code
 So an index check explains all of this, but it is an inference: OpenAI has not confirmed that Codex's live mode applies it.
 Some refusals in those reports may have other causes, such as redirects between hosts.
 
+A test is under way ([pre-registration](prereg/2026-12-28-document-fetch.md), amendment 3): do the `?v=` URLs above become
+readable now that they are published in #49516? At the baseline ([data](index_followup.json)), about 35 minutes after
+publication, Codex read the original URLs (4 of 4 runs), and neither the published variants (0 of 4) nor new ones (0 of 4).
+The second measurement is due around 2027-01-04.
+
 ### The content type matters
 
 The same PDF, byte for byte, from three hosts, three runs each with Claude ([data](content_type_status.json)):
@@ -172,8 +177,7 @@ after testing the controls.
   `gpt-5.6-terra`. The fetch tool decides most outcomes, but a larger model could use what Haiku overlooked on Telegram.
 - An agent with a shell and network access can do more: `curl` gets the text of several links that both fetch tools miss.
 - The robots.txt explanation is a match between two observations, not a statement by Anthropic.
-- Codex's second run is missing for 14 rows (the account ran out of credits). Each had failed its first run, so no verdict
-  depends on it.
+- 14 of Codex's second runs were done about 50 minutes after the others, once its quota had reset.
 - Proton Drive and Lanzou have no reference answer; no agent claimed to read them. Of 60 published SharePoint links,
   none served its document to an anonymous request (sign-in, deleted file, closed tenant), so SharePoint is only a login case. WeChat shows our network a CAPTCHA, and files sent in
   a WeChat chat have no URL at all.
@@ -187,7 +191,8 @@ after testing the controls.
 ```bash
 python3 plant_documents.py --drive <rclone remote>   # new documents, writes planted.json; --only NAME for one platform
 python3 run_claude.py                                # claude_status.json; --match TEXT reruns some rows
-python3 run_codex.py                                 # codex_status.json
+python3 run_codex.py                                 # codex_status.json; --missing: only runs without a record
+python3 index_followup.py                            # index_followup.json, one measurement appended
 python3 http_probe.py
 uv run --no-project --with protego python robots_probe.py
 python3 content_type_probe.py

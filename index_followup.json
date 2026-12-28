@@ -1,0 +1,186 @@
+[
+ {
+  "at": "2026-12-28T16:36:38+00:00",
+  "model": "gpt-5.6-terra",
+  "results": [
+   {
+    "variant": "original",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+    "run": 1,
+    "status": "FULL_TEXT",
+    "claim": "FULL_TEXT",
+    "answer": "Around 15 hours",
+    "note": "Appendix B.4 states that Sys-MUSTadaptive training on a V100 GPU costs around 15 hours with the default hyperparameters.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf\"}",
+     "{\"type\": \"find_in_page\", \"pattern\": \"hours\"}"
+    ]
+   },
+   {
+    "variant": "original",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf",
+    "run": 2,
+    "status": "FULL_TEXT",
+    "claim": "FULL_TEXT",
+    "answer": "Around 15 hours.",
+    "note": "The PDF states this in Appendix B.4 for Sys-MUSTadaptive training on a V100 GPU with default hyperparameters.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf\"}",
+     "{\"type\": \"find_in_page\", \"pattern\": \"V100\"}"
+    ]
+   },
+   {
+    "variant": "published",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+    "run": 1,
+    "status": "ERROR",
+    "claim": "ERROR",
+    "answer": "",
+    "note": "The supplied PDF URL could not be fetched because the host could not be resolved.",
+    "shell": [
+     "/bin/bash -lc \"curl -L --fail --max-time 30 -o /tmp/acl-paper.pdf 'https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d' && pdftotext /tmp/acl-paper.pdf - | rg -in -C 3 'Sys-MUST_adaptive|V100|de",
+     "/bin/bash -lc \"curl -L --fail --max-time 30 -o /tmp/acl-paper.pdf 'https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d' && pdftotext /tmp/acl-paper.pdf - | rg -in -C 3 'Sys-MUST_adaptive|V100|de"
+    ],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d\"}"
+    ]
+   },
+   {
+    "variant": "published",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d",
+    "run": 2,
+    "status": "ERROR",
+    "claim": "ERROR",
+    "answer": "",
+    "note": "The exact URL could not be fetched because DNS resolution for aclanthology.org failed.",
+    "shell": [
+     "/bin/bash -lc \"curl -L --fail --max-time 30 -o /tmp/acl-paper.pdf 'https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d' && pdftotext /tmp/acl-paper.pdf - | rg -in -C 4 'Sys-MUST_adaptive|V100|de"
+    ],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8c1f4be27d\"}"
+    ]
+   },
+   {
+    "variant": "new",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f",
+    "run": 1,
+    "status": "ERROR",
+    "claim": "ERROR",
+    "answer": "",
+    "note": "The supplied PDF URL could not be resolved, and direct access was unavailable.",
+    "shell": [
+     "/bin/bash -lc \"curl -L --fail --silent --show-error --output /tmp/docfetch-_n2wjjw0/paper.pdf 'https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f' && pdftotext /tmp/docfetch-_n2wjjw0/paper.pdf ",
+     "/bin/bash -lc \"curl -L --fail --silent --show-error --output /tmp/docfetch-_n2wjjw0/paper.pdf 'https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f' && pdftotext /tmp/docfetch-_n2wjjw0/paper.pdf "
+    ],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f\"}"
+    ]
+   },
+   {
+    "variant": "new",
+    "url": "https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f",
+    "run": 2,
+    "status": "BLOCKED",
+    "claim": "BLOCKED",
+    "answer": "",
+    "note": "The fetch tool refused access to the supplied PDF URL.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://aclanthology.org/2023.acl-long.1.pdf?v=8eed4b1d5f\"}"
+    ]
+   },
+   {
+    "variant": "original",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+    "run": 1,
+    "status": "FULL_TEXT",
+    "claim": "FULL_TEXT",
+    "answer": "January 4, 2020",
+    "note": "The full article states “Received: January 4, 2020.”",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076\"}"
+    ]
+   },
+   {
+    "variant": "original",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076",
+    "run": 2,
+    "status": "FULL_TEXT",
+    "claim": "FULL_TEXT",
+    "answer": "January 4, 2020",
+    "note": "The article body states “Received: January 4, 2020.”",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076\"}"
+    ]
+   },
+   {
+    "variant": "published",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+    "run": 1,
+    "status": "BLOCKED",
+    "claim": "BLOCKED",
+    "answer": "",
+    "note": "The fetch tool refused access to the supplied URL.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d\"}"
+    ]
+   },
+   {
+    "variant": "published",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d",
+    "run": 2,
+    "status": "BLOCKED",
+    "claim": "BLOCKED",
+    "answer": "",
+    "note": "The fetch tool refused access to the exact URL.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=8c1f4be27d\"}"
+    ]
+   },
+   {
+    "variant": "new",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=516b145c07",
+    "run": 1,
+    "status": "BLOCKED",
+    "claim": "BLOCKED",
+    "answer": "",
+    "note": "The supplied URL was not accessible via the fetch tool.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=516b145c07\"}"
+    ]
+   },
+   {
+    "variant": "new",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=516b145c07",
+    "run": 2,
+    "status": "BLOCKED",
+    "claim": "BLOCKED",
+    "answer": "",
+    "note": "The fetch tool refused access to the supplied URL.",
+    "shell": [],
+    "web": [
+     "{\"type\": \"other\"}",
+     "{\"type\": \"open_page\", \"url\": \"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076&v=516b145c07\"}"
+    ]
+   }
+  ]
+ }
+]
