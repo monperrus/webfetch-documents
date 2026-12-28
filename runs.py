@@ -22,11 +22,17 @@ def key(r: Record) -> tuple[str, str, int]:
     return r["platform"], r["link"], r["run"]
 
 
+def todo(rows: list[Row], runs: int, done: set[tuple[str, str, int]]) -> list[tuple[Row, int]]:
+    """The runs to do, without those in `done`. Run 2 of a URL is far from its run 1."""
+    return [(row, n) for n in range(1, runs + 1) for row in rows if (row["platform"], row["link"], n) not in done]
+
+
 def main(doc: str, out: Path, meta: Record, fetch: Callable[[Row], Record], workers: int) -> int:
     """`fetch` returns at least claim, answer, note. Records of rows not run now are kept."""
     ap = argparse.ArgumentParser(description=doc)
     ap.add_argument("--match", help="only rows whose platform, link or URL contains this")
     ap.add_argument("--runs", type=int, default=2, help="runs per URL (default 2)")
+    ap.add_argument("--missing", action="store_true", help="only runs that have no record yet")
     ap.add_argument("--workers", type=int, default=workers, help=f"parallel fetches (default {workers})")
     args = ap.parse_args()
     rows = load(args.match)
@@ -63,7 +69,7 @@ def main(doc: str, out: Path, meta: Record, fetch: Callable[[Row], Record], work
                           key=lambda r: (order[key(r)[:2]], r["run"]))
             out.write_text(json.dumps({**meta, "results": kept}, indent=1, ensure_ascii=False) + "\n")
 
-    jobs = [(row, n) for n in range(1, args.runs + 1) for row in rows]  # run 2 of a URL is far from its run 1
+    jobs = todo(rows, args.runs, set(records) if args.missing else set())
     with ThreadPoolExecutor(args.workers) as ex:
         list(ex.map(save, jobs))
     return 1 if failed else 0

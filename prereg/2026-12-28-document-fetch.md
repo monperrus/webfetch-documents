@@ -43,3 +43,12 @@ The predictions stand as written.
   platforms is read from the public rows, whose URLs have been on public pages for months or years.
 - Box gets a more distinctive question (the probe found "30" and "50" in the viewer shell). The tmpfiles.org direct row
   is dropped: that link carries a token that expires.
+
+## Amendment 3, 2026-12-28, after the matrix run, before any follow-up measurement
+- The 14 missing second runs of Codex are done once its quota is back (`run_codex.py --missing`).
+- Index follow-up (`index_followup.py`). The ACL and PLOS URLs with `v=8c1f4be27d` were published in
+  github.com/openai/codex/issues/49516 on 2026-12-28 at 16:03 UTC. Codex gets, twice each, the original URL, the published
+  variant, and a variant with a new random query string: once now, and once about 7 days later.
+- A measurement counts only if both original URLs are read. Evidence for an index check: the published variant of a page is
+  read in both runs while the new variant is read in none. If the published variants stay refused, the test says nothing:
+  the crawler may not have visited them. If the new variants are read, the claim that unseen URLs are refused is wrong.
