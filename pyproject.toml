@@ -1,0 +1,23 @@
+[project]
+name = "webfetch-documents"
+version = "0"
+description = "Can AI agents read documents shared on file hosting platforms?"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["anthropic"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "mypy", "ruff"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
