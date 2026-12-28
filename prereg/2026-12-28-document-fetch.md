@@ -1,0 +1,29 @@
+# Pre-registration: can AI agents read documents shared on file hosting platforms?
+
+Written before any agent run. Matrix: [`matrix.py`](../matrix.py) (public rows) and `planted.json` (planted rows).
+
+## Data
+One row per URL, one question per row on the document body, two runs per agent and row.
+- Claude: `claude-haiku-4-5-20251001` with the API tool `web_fetch_20260209`, as in webfetch-papers.
+- Codex: `gpt-5.6-terra`, `codex exec --search`, as in webfetch-papers.
+
+## Outcome
+A row is **read** by an agent when both runs return the expected answer (`FULL_TEXT`). A claim with another answer is
+`WRONG`; a claim on a row without a reference answer is `UNVERIFIED` and counts as not read.
+Rows an anonymous person cannot read either (`access` login, captcha or dead) are reported, but are outside the denominators.
+
+## Predictions
+1. Share links: each agent reads fewer than half of the share links that a person can open without an account.
+2. Pairs: on platforms with both forms, the direct link is read more often than the share link, for each agent.
+3. End-to-end encrypted hosts (MEGA, Proton Drive), whose key is in the URL fragment: read by no agent.
+4. Chinese platforms (WeChat, Baidu, Quark, Aliyun, Lanzou, Tencent, Feishu, KDocs): at most 2 of 8 read by any agent.
+5. HTTP 200 does not imply readable: at least a third of the share links that answer 200 to curl are not read by Claude.
+
+## Validity
+Positive control: the PDF on catbox, plain bytes at a plain URL, read by both agents in both runs. Negative controls:
+the Drive PDF that is not shared, and the rows with `access` login: never `FULL_TEXT`. If a control fails for an
+agent, its column is not published.
+
+## Known limits, stated in advance
+One document per platform and link form; one day; the anonymous-access column comes from one network (Sweden) and
+headless Chromium. The public documents are not the same document, so differences of format mix with those of platform.
