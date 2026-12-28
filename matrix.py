@@ -45,10 +45,20 @@ _BLAS_Q = "Which computer systems had the six English institutions that started 
 _ACL = "https://aclanthology.org/2023.acl-long.1.pdf"
 _ACL_Q = "How many hours does training Sys-MUST_adaptive on a V100 GPU cost with the default implementation?"
 
+_PLOS = "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076"
+_PLOS_Q = "On which date did the journal receive the article?"
+_UNSEEN = "v=8c1f4be27d"  # the same bytes at a URL no crawler has seen, as every planted URL is
+
 CONTROLS: list[Row] = [
     _r("control: ACL Anthology", "direct", "PDF", _ACL, "download", _ACL_Q, [["15"]]),
-    # The same bytes at a URL no crawler has seen, as every planted URL is.
-    _r("control: unseen URL", "direct", "PDF", _ACL + "?v=8c1f4be27d", "download", _ACL_Q, [["15"]]),
+    _r("control: ACL, unseen URL", "direct", "PDF", f"{_ACL}?{_UNSEEN}", "download", _ACL_Q, [["15"]]),
+    _r("control: PLOS ONE", "direct", "HTML", _PLOS, "view", _PLOS_Q, [["january 4, 2020"], ["4 january 2020"],
+                                                                       ["2020-01-04"]]),
+    _r("control: PLOS, unseen URL", "direct", "HTML", f"{_PLOS}&{_UNSEEN}", "view", _PLOS_Q,
+       [["january 4, 2020"], ["4 january 2020"], ["2020-01-04"]]),
+    _r("control: GitHub raw, unseen URL", "direct", "PDF",
+       f"https://raw.githubusercontent.com/tpn/pdfs/master/{_BLAS}?{_UNSEEN}", "download", _BLAS_Q,
+       [["icl", "1906"]]),
 ]
 for _row in CONTROLS:
     _row["source"] = "control"
@@ -62,8 +72,8 @@ PUBLIC: list[Row] = [
        "https://liveutm-my.sharepoint.com/:b:/g/personal/shahizan_live_utm_my/"
        "IQA1-AjXEPoYQ6i--Rwy0WF-AXTARdMm-gR4-yHxDWi_Siw?e=2i49wb", "login", GENERIC, []),
     _r("Box", "share", "PDF", "https://app.box.com/s/rj3wc1n76bu90b6tjr1jm6bgaetx79lh", "view",
-       "According to the abstract, against how many semi-supervised methods, and over how many datasets, is the "
-       "algorithm compared?", [["30", "50"]]),
+       "Which ISBN-like number, starting with 978, is printed at the bottom left of page 1?",
+       [["978-1-5386-1376-4"]]),
     _r("iCloud Drive", "share", "PDF",
        "https://www.icloud.com/iclouddrive/0teMaUh1a8whndQ8vgEyzKVww#Helm_image_reference_proposal", "download",
        "Which people are quoted on the slide 'The community voice'?", [["robby"], ["phil will"]]),

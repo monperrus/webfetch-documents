@@ -82,7 +82,7 @@ def catbox(f: Path, _: str) -> Links:
 
 def tmpfiles(f: Path, _: str) -> Links:
     url = json.loads(curl("-F", f"file=@{f}", "https://tmpfiles.org/api/v1/upload"))["data"]["url"]
-    return [("share", url), ("direct", url.replace("tmpfiles.org/", "tmpfiles.org/dl/"))]
+    return [("share", url)]  # its direct link carries a token that expires
 
 
 def gofile(f: Path, _: str) -> Links:

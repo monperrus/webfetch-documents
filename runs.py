@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
+from threading import Lock
 from typing import Any
 
 from grading import grade
@@ -37,15 +39,31 @@ def main(doc: str, out: Path, meta: Record, fetch: Callable[[Row], Record], work
         rec = {"platform": row["platform"], "link": row["link"], "url": row["url"], "run": run,
                "status": grade(got["claim"], got["answer"], row["expected"]), **got,
                "at": datetime.now(UTC).isoformat(timespec="seconds")}
-        print(f"{row['platform']:26}{row['link']:8}{run}  {rec['status']:13}{rec['note'][:90]}", flush=True)
+        print(f"{row['platform']:32}{row['link']:8}{run}  {rec['status']:13}{rec['note'][:90]}", flush=True)
         return rec
+
+    lock = Lock()
+    old = json.loads(out.read_text())["results"] if out.exists() else []
+    records = {key(r): r for r in old}
+    order = {(r["platform"], r["link"]): i for i, r in enumerate(load())}
+    failed = 0
+
+    def save(job: tuple[Row, int]) -> None:
+        """Written after every fetch, so that a crash or a usage limit loses nothing."""
+        nonlocal failed
+        try:
+            rec = one(job)
+        except Exception as e:  # the harness failed: no record, exit code 1, rerun with --match
+            failed += 1
+            print(f"{job[0]['platform']} {job[0]['link']} run {job[1]}: not measured: {e!r}"[:400], file=sys.stderr)
+            return
+        with lock:
+            records[key(rec)] = rec
+            kept = sorted((r for r in records.values() if key(r)[:2] in order),
+                          key=lambda r: (order[key(r)[:2]], r["run"]))
+            out.write_text(json.dumps({**meta, "results": kept}, indent=1, ensure_ascii=False) + "\n")
 
     jobs = [(row, n) for n in range(1, args.runs + 1) for row in rows]  # run 2 of a URL is far from its run 1
     with ThreadPoolExecutor(args.workers) as ex:
-        new = list(ex.map(one, jobs))
-    old = json.loads(out.read_text())["results"] if out.exists() else []
-    merged = {key(r): r for r in old} | {key(r): r for r in new}
-    order = {(r["platform"], r["link"]): i for i, r in enumerate(load())}
-    results = sorted((r for r in merged.values() if key(r)[:2] in order), key=lambda r: (order[key(r)[:2]], r["run"]))
-    out.write_text(json.dumps({**meta, "results": results}, indent=1, ensure_ascii=False) + "\n")
-    return 0
+        list(ex.map(save, jobs))
+    return 1 if failed else 0

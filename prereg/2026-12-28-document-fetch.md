@@ -35,3 +35,11 @@ Codex refused catbox, so catbox is a platform under test and not a control. Chan
   planted URL is new. If an agent fails it, that agent's planted rows measure the age of the URL, not the platform.
 - WeTransfer was dropped from the matrix before the first commit: its link could not be confirmed to be alive.
 The predictions stand as written.
+
+## Amendment 2, 2026-12-28, after running the controls and the HTTP probe, before the matrix run
+- On the controls, Codex read the ACL PDF (2 of 2) and did not read the same PDF with an unseen query string (0 of 2);
+  Claude read both. Two more hosts (PLOS ONE, GitHub raw) replicate that diagnostic.
+- Codex's planted rows are therefore expected to fail whatever the platform. They are reported, and its result on
+  platforms is read from the public rows, whose URLs have been on public pages for months or years.
+- Box gets a more distinctive question (the probe found "30" and "50" in the viewer shell). The tmpfiles.org direct row
+  is dropped: that link carries a token that expires.

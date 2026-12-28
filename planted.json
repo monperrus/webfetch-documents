@@ -100,20 +100,6 @@
    "source": "planted"
   },
   {
-   "platform": "tmpfiles.org",
-   "link": "direct",
-   "kind": "PDF",
-   "url": "https://tmpfiles.org/dl/wLAP8u4smQUx/field-notes.pdf",
-   "question": "What is the calibration code of the tide gauge?",
-   "expected": [
-    [
-     "M1B9110DA"
-    ]
-   ],
-   "access": "download",
-   "source": "planted"
-  },
-  {
    "platform": "Gofile",
    "link": "share",
    "kind": "PDF",
