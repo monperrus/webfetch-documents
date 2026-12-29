@@ -1,5 +1,7 @@
 # Can AI Agents Read Documents Shared On File Hosting Platforms?
 
+Martin Monperrus, 2026-12-28
+
 You share a document with a link: Google Drive, Dropbox, OneDrive, WeChat. Can an AI agent that is given the link read it?
 This is [webfetch-papers](https://github.com/monperrus/webfetch-papers) for arbitrary documents, with one difference: every
 claimed read is checked against the known content of the document.
