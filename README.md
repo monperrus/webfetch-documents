@@ -32,6 +32,24 @@ Measured on 2026-12-28, with the web fetch tools of Claude and Codex, on links t
 - Codex: attach the file, or let it download the link with `curl` in a sandbox that has network access; its web tool opened
   no new link.
 
+### Workaround: let the agent rewrite the link
+
+An agent that gets a share link can build the readable one itself, if its fetch tool accepts a URL that the model wrote.
+Tested on 2026-12-29 with Claude Haiku 4.5, giving only the share link:
+
+- **Claude Code: yes.** The skill [read-shared-links](skills/read-shared-links/SKILL.md) turns a Google Docs `/edit` link into the
+  `/export?format=txt` one and follows Google's redirect. The document was read in 4 of 4 sessions with the skill, and in 0 of 3
+  without it: Claude then assumes that a login is needed.
+- **The API tool `web_fetch`: no.** Told the same rule, the model asked for the right URL in 4 of 4 runs, and the tool refused it
+  each time (`url_not_in_prior_context`): it only opens URLs that are already in the conversation. Give the rewritten link yourself.
+- **Codex: no.** Its web tool refuses the export link even when it is given.
+
+For a PDF on GitHub, Claude Code does not need jsDelivr. Its `WebFetch` decodes no PDF, whatever the content type, but saves the file,
+and the `Read` tool opens it: this worked with the raw link in 2 of 2 sessions with the skill and 2 of 2 without. The skill only saves
+failed fetches. jsDelivr matters for the API tool.
+
+To install the skill: `ln -s "$PWD/skills/read-shared-links" ~/.claude/skills/`
+
 ## Results
 
 A link is read when **both** runs return the right answer to a question on the document body.
@@ -169,7 +187,7 @@ With `application/octet-stream`, the tool hands the model the PDF as undecoded b
 ### Predictions
 
 The [pre-registration](prereg/2026-12-28-document-fetch.md) was committed before the matrix run, with two amendments made
-after testing the controls.
+after testing the controls. A third one, made after it, covers the index follow-up.
 
 1. Each agent reads fewer than half of the share links: **held**, 0 of 23 for both.
 2. Direct links are read more often than share links: **held for Claude**, 3 of 8 against 0 of 23; **not for Codex**, 0 and 0.
