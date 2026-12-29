@@ -23,7 +23,7 @@ class Row(TypedDict):
 
 # Access values that give a person the document body without an account.
 OPEN_ACCESS = ("view", "download")
-CONTROL_POSITIVE = ("control: ACL Anthology", "direct")  # not a file host: webfetch-papers has both agents read it
+CONTROL_POSITIVE = ("control: ACL Anthology", "direct")  # not a file host: both agents read it
 GENERIC = "What is the first heading or the first sentence of the document body (not the file name)?"
 
 

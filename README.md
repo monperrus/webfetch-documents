@@ -2,9 +2,13 @@
 
 Martin Monperrus, 2026-12-28
 
-You share a document with a link: Google Drive, Dropbox, OneDrive, WeChat. Can an AI agent that is given the link read it?
-This is [webfetch-papers](https://github.com/monperrus/webfetch-papers) for arbitrary documents, with one difference: every
-claimed read is checked against the known content of the document.
+People share documents by link, and more and more often the first reader is an AI agent, asked to summarize, review or compare.
+The Share button was built for a person with a browser. If the agent cannot open the link, the document does not exist for it:
+the report is left out of the analysis, the application out of the comparison. The author does not find out, because the link
+works when they click on it. "Anyone with the link can view" has come to mean any human.
+
+We measure how far this goes. We give two agents, Claude and Codex, links to documents on 31 platforms, such as Google Drive,
+Dropbox, OneDrive and WeChat, and check every claimed read against the known content of the document.
 
 ## TL;DR
 
