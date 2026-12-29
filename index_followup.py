@@ -14,10 +14,13 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from typing import Any
 
+import run_codex
 from grading import grade
 from matrix import CONTROLS, HERE, Row
-from run_codex import MODEL, fetch
 
+# Not the model of codex_status.json: Codex stopped serving gpt-5.6-terra to ChatGPT accounts by 2026-12-29. Compare
+# only measurements made with the same model.
+MODEL = "gpt-5.6-luna"
 OUT = HERE / "index_followup.json"
 PAGES = {"control: ACL Anthology": "?", "control: PLOS ONE": "&"}
 PUBLISHED = "v=8c1f4be27d"
@@ -38,12 +41,13 @@ def variants() -> list[tuple[str, Row]]:
 
 def measure(job: tuple[str, Row, int]) -> dict[str, Any]:
     name, row, run = job
-    got = fetch(row)
+    got = run_codex.fetch(row)
     return {"variant": name, "url": row["url"], "run": run,
             "status": grade(got["claim"], got["answer"], row["expected"]), **got}
 
 
 def main() -> int:
+    run_codex.MODEL = MODEL
     jobs = [(name, row, n) for name, row in variants() for n in range(1, RUNS + 1)]
     at = datetime.now(UTC).isoformat(timespec="seconds")
     with ThreadPoolExecutor(4) as ex:  # a harness failure raises: nothing is recorded

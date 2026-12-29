@@ -52,3 +52,8 @@ The predictions stand as written.
 - A measurement counts only if both original URLs are read. Evidence for an index check: the published variant of a page is
   read in both runs while the new variant is read in none. If the published variants stay refused, the test says nothing:
   the crawler may not have visited them. If the new variants are read, the claim that unseen URLs are refused is wrong.
+
+## Amendment 4, 2026-12-29, before the second index measurement
+- Codex no longer serves `gpt-5.6-terra` to ChatGPT accounts. The index follow-up uses `gpt-5.6-luna`; its baseline was taken
+  on 2026-12-29 at 09:03 UTC, 17 hours after the variants were published: originals 4 of 4, published 0 of 4, new 0 of 4.
+- The second measurement is compared with that baseline only. The decision rule of amendment 3 stands.

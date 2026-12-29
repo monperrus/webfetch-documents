@@ -171,7 +171,16 @@ Some refusals in those reports may have other causes, such as redirects between 
 A test is under way ([pre-registration](prereg/2026-12-28-document-fetch.md), amendment 3): do the `?v=` URLs above become
 readable now that they are published in #49516? At the baseline ([data](index_followup.json)), about 35 minutes after
 publication, Codex read the original URLs (4 of 4 runs), and neither the published variants (0 of 4) nor new ones (0 of 4).
-The second measurement is due around 2027-01-04.
+Codex then stopped serving `gpt-5.6-terra` to ChatGPT accounts, so the test goes on with `gpt-5.6-luna`, whose own baseline,
+17 hours after publication, is the same: 4 of 4, 0 of 4 and 0 of 4. The second measurement is due around 2027-01-04.
+
+### A plain PDF on one's own site
+
+Three papers in PDF on the author's own site (`application/pdf`, allowed by robots.txt), two runs per URL, on 2026-12-29. The URLs are not in the data files, because they name the author.
+
+- Claude read all of them, at the original URL (6 of 6 runs) and with a new query string (6 of 6).
+- Codex (`gpt-5.6-luna`) read one of the three at its original URL (2 of 6 runs), and none with a new query string (0 of 6).
+  The control pages were read (4 of 4). So a public PDF on a plain web server is not enough for Codex.
 
 ### The content type matters
 
@@ -188,7 +197,7 @@ With `application/octet-stream`, the tool hands the model the PDF as undecoded b
 ### Predictions
 
 The [pre-registration](prereg/2026-12-28-document-fetch.md) was committed before the matrix run, with two amendments made
-after testing the controls. A third one, made after it, covers the index follow-up.
+after testing the controls. Two more, made after it, cover the index follow-up.
 
 1. Each agent reads fewer than half of the share links: **held**, 0 of 23 for both.
 2. Direct links are read more often than share links: **held for Claude**, 3 of 8 against 0 of 23; **not for Codex**, 0 and 0.
