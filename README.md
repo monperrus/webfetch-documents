@@ -29,8 +29,8 @@ Measured on 2026-12-28, with the web fetch tools of Claude and Codex, on links t
   sent as `application/octet-stream`, as `raw.githubusercontent.com` does ([test](#the-content-type-matters)).
 - Google Docs: give `https://docs.google.com/document/d/<ID>/export?format=txt`, not the `/edit` link.
 - PDF in a GitHub repository: `https://cdn.jsdelivr.net/gh/<user>/<repo>@<branch>/<file>` works for Claude, the GitHub links do not.
-- Codex: attach the file, or let it download the link with `curl` in a sandbox that has network access; its web tool opened
-  no new link.
+- Codex: attach the file, or [turn its web tool off](#workaround-for-codex-turn-its-web-tool-off) and allow network access, so
+  that it downloads the link with `curl`; its web tool opened no new link.
 
 ### Workaround: let the agent rewrite the link
 
@@ -190,27 +190,26 @@ suggests that its index is the one that counts, but two are too few to tell.
 
 When Codex may use other sources, it answers from another copy found by search, and can still cite the URL that it could not open.
 
-### Workaround for Codex: its shell
+### Workaround for Codex: turn its web tool off
 
-Codex's shell has no such index, but its sandbox has no network by default. With network access, Codex downloads the URL with
-`curl`:
+Codex's shell has no such index. Without the web tool, and with network access in the sandbox, Codex downloads the URL with `curl`:
 
 ```toml
 # ~/.codex/config.toml
+web_search = "disabled"
 sandbox_mode = "workspace-write"
 [sandbox_workspace_write]
 network_access = true
 ```
 
-- Direct links of catbox, Dropbox, Google Drive and Google Docs: read in 11 of 14 runs with network access, 0 of 9 without (one
-  more run without it is left out: it gave the answer with no access to the document, probably from a file on the test machine).
-- The 3 failures are runs where Codex gave up after its web tool's refusal. With this line in the prompt, it read 4 of 4 (Google
-  Drive and Google Docs). It should work from `AGENTS.md` too, which was not tested:
+- With `gpt-6.1-terra`, on the direct links of Google Docs and Google Drive, Codex read 6 of 6 with the web tool off, and 0 of 6
+  with it on: after the refusal, it never tried the shell. The setting also turns off web search.
+- To keep web search, leave the tool on and add this line to the prompt. With `gpt-5.6-luna`, on the same links, it read 4 of 4:
   > When the web tool refuses a URL or returns no text, download the URL with `curl -L` in the shell and read the file
   > (`pdftotext` for a PDF).
-- Turning the web tool off (`web_search = "disabled"`) needs no prompt: Codex goes straight to `curl`. With `gpt-6.1-terra`, on
-  the direct links of Google Docs and Google Drive, it read 6 of 6 with the tool off and 0 of 6 with it on, where it never
-  tried the shell. The same setting also turns off web search.
+- Network access alone is not reliable. With `gpt-5.6-luna`, on the direct links of catbox, Dropbox, Google Drive and Google Docs,
+  Codex read 11 of 14, against 0 of 9 without network access (one more run without it is left out: it gave the answer with no
+  access to the document, probably from a file on the test machine).
 - Share links still fail (Google Drive, Google Docs, Dropbox: 0 of 3): `curl` gets the viewer page. Give the direct link.
 
 Network access has a cost: a document with hidden instructions could make the agent send local files out.
