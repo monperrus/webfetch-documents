@@ -208,6 +208,9 @@ network_access = true
   Drive and Google Docs). It should work from `AGENTS.md` too, which was not tested:
   > When the web tool refuses a URL or returns no text, download the URL with `curl -L` in the shell and read the file
   > (`pdftotext` for a PDF).
+- Turning the web tool off (`web_search = "disabled"`) needs no prompt: Codex goes straight to `curl`. With `gpt-6.1-terra`, on
+  the direct links of Google Docs and Google Drive, it read 6 of 6 with the tool off and 0 of 6 with it on, where it never
+  tried the shell. The same setting also turns off web search.
 - Share links still fail (Google Drive, Google Docs, Dropbox: 0 of 3): `curl` gets the viewer page. Give the direct link.
 
 Network access has a cost: a document with hidden instructions could make the agent send local files out.
