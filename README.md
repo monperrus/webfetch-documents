@@ -176,11 +176,41 @@ Codex then stopped serving `gpt-5.6-terra` to ChatGPT accounts, so the test goes
 
 ### A plain PDF on one's own site
 
-Three papers in PDF on the author's own site (`application/pdf`, allowed by robots.txt), two runs per URL, on 2026-12-29. The URLs are not in the data files, because they name the author.
+PDFs on the author's own site (`application/pdf`, allowed by robots.txt), on 2026-12-29. Their URLs are not in the data files,
+because they name the author.
 
-- Claude read all of them, at the original URL (6 of 6 runs) and with a new query string (6 of 6).
-- Codex (`gpt-5.6-luna`) read one of the three at its original URL (2 of 6 runs), and none with a new query string (0 of 6).
-  The control pages were read (4 of 4). So a public PDF on a plain web server is not enough for Codex.
+- **Claude** read 3 of 3 PDFs, at the original URL (6 of 6 runs) and with a new query string (6 of 6).
+- **Codex** (`gpt-5.6-luna`), one run on each of 24 PDFs drawn at random: it opened 6 of the 12 that the Wayback Machine has
+  archived, and 0 of the 12 that it has not. With a new query string, it read none (0 of 6 runs on 3 PDFs).
+
+The server's log says why. Claude's fetches are in it. Codex's web tool sent no request, even for the PDFs it read: it reads a
+copy stored by OpenAI, and refuses a URL that has none. So no setting of the server can help. A visit by `GPTBot` is not enough:
+at least 9 of the refused PDFs had one in the two weeks before. The two sampled PDFs that `OAI-SearchBot` visited were both opened, which
+suggests that its index is the one that counts, but two are too few to tell.
+
+When Codex may use other sources, it answers from another copy found by search, and can still cite the URL that it could not open.
+
+### Workaround for Codex: its shell
+
+Codex's shell has no such index, but its sandbox has no network by default. With network access, Codex downloads the URL with
+`curl`:
+
+```toml
+# ~/.codex/config.toml
+sandbox_mode = "workspace-write"
+[sandbox_workspace_write]
+network_access = true
+```
+
+- Direct links of catbox, Dropbox, Google Drive and Google Docs: read in 11 of 14 runs with network access, 0 of 9 without (one
+  more run without it is left out: it gave the answer with no access to the document, probably from a file on the test machine).
+- The 3 failures are runs where Codex gave up after its web tool's refusal. With this line in the prompt, it read 4 of 4 (Google
+  Drive and Google Docs). It should work from `AGENTS.md` too, which was not tested:
+  > When the web tool refuses a URL or returns no text, download the URL with `curl -L` in the shell and read the file
+  > (`pdftotext` for a PDF).
+- Share links still fail (Google Drive, Google Docs, Dropbox: 0 of 3): `curl` gets the viewer page. Give the direct link.
+
+Network access has a cost: a document with hidden instructions could make the agent send local files out.
 
 ### The content type matters
 
