@@ -48,7 +48,8 @@ For a PDF on GitHub, Claude Code does not need jsDelivr. Its `WebFetch` decodes 
 and the `Read` tool opens it: this worked with the raw link in 2 of 2 sessions with the skill and 2 of 2 without. The skill only saves
 failed fetches. jsDelivr matters for the API tool.
 
-To install the skill: `ln -s "$PWD/skills/read-shared-links" ~/.claude/skills/`
+To install the skill: `npx skills add monperrus/webfetch-documents`, or from a clone,
+`ln -s "$PWD/skills/read-shared-links" ~/.claude/skills/`.
 
 ## Results
 

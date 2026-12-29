@@ -1,6 +1,7 @@
 ---
 name: read-shared-links
 description: Read a Google Docs link, or a PDF on GitHub, that WebFetch cannot read as given. Use BEFORE fetching any docs.google.com/document link (one shared with "anyone with the link" is readable without a login), any github.com or raw.githubusercontent.com link that ends in .pdf, and whenever WebFetch answers that a PDF is compressed, binary or FlateDecode.
+license: MIT
 ---
 
 # Read shared links
